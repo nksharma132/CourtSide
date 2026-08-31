@@ -1,0 +1,6740 @@
+{
+  "MS": {
+    "LEONG Jun Hao": {
+      "elo": 1619.16,
+      "matches_played": 134,
+      "wins": 74,
+      "losses": 60,
+      "win_pct": 55.2
+    },
+    "Kantawat LEELAVECHABUTR": {
+      "elo": 1456.95,
+      "matches_played": 6,
+      "wins": 1,
+      "losses": 5,
+      "win_pct": 16.7
+    },
+    "SOO Teck Zhi": {
+      "elo": 1484.08,
+      "matches_played": 12,
+      "wins": 5,
+      "losses": 7,
+      "win_pct": 41.7
+    },
+    "Chico Aura DWI WARDOYO": {
+      "elo": 1563.9,
+      "matches_played": 117,
+      "wins": 58,
+      "losses": 59,
+      "win_pct": 49.6
+    },
+    "Mithun MANJUNATH": {
+      "elo": 1484.73,
+      "matches_played": 66,
+      "wins": 28,
+      "losses": 38,
+      "win_pct": 42.4
+    },
+    "Henrikho Wibowo KHO": {
+      "elo": 1388.31,
+      "matches_played": 10,
+      "wins": 0,
+      "losses": 10,
+      "win_pct": 0.0
+    },
+    "Chirag SEN": {
+      "elo": 1376.47,
+      "matches_played": 23,
+      "wins": 4,
+      "losses": 19,
+      "win_pct": 17.4
+    },
+    "Hashiru SHIMONO": {
+      "elo": 1568.2,
+      "matches_played": 10,
+      "wins": 8,
+      "losses": 2,
+      "win_pct": 80.0
+    },
+    "Shreyansh JAISWAL": {
+      "elo": 1487.9,
+      "matches_played": 12,
+      "wins": 5,
+      "losses": 7,
+      "win_pct": 41.7
+    },
+    "Fikri Ihsandi HADMADI": {
+      "elo": 1505.58,
+      "matches_played": 7,
+      "wins": 4,
+      "losses": 3,
+      "win_pct": 57.1
+    },
+    "Mek NARONGRIT": {
+      "elo": 1500.0,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "CHONG Yee Han": {
+      "elo": 1467.25,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "LE Duc Phat": {
+      "elo": 1457.74,
+      "matches_played": 10,
+      "wins": 3,
+      "losses": 7,
+      "win_pct": 30.0
+    },
+    "Kunlavut VITIDSARN": {
+      "elo": 1870.46,
+      "matches_played": 241,
+      "wins": 161,
+      "losses": 80,
+      "win_pct": 66.8
+    },
+    "Dionysius Hayom RUMBAKA": {
+      "elo": 1525.03,
+      "matches_played": 6,
+      "wins": 4,
+      "losses": 2,
+      "win_pct": 66.7
+    },
+    "Korakrit LAOTRAKUL": {
+      "elo": 1425.52,
+      "matches_played": 17,
+      "wins": 5,
+      "losses": 12,
+      "win_pct": 29.4
+    },
+    "Tanongsak SAENSOMBOONSUK": {
+      "elo": 1553.15,
+      "matches_played": 65,
+      "wins": 33,
+      "losses": 32,
+      "win_pct": 50.8
+    },
+    "Thomas ROUXEL": {
+      "elo": 1407.85,
+      "matches_played": 46,
+      "wins": 13,
+      "losses": 33,
+      "win_pct": 28.3
+    },
+    "Kantaphon WANGCHAROEN": {
+      "elo": 1496.91,
+      "matches_played": 204,
+      "wins": 79,
+      "losses": 125,
+      "win_pct": 38.7
+    },
+    "Ygor COELHO": {
+      "elo": 1361.13,
+      "matches_played": 51,
+      "wins": 11,
+      "losses": 40,
+      "win_pct": 21.6
+    },
+    "Cao Cuong PHAM": {
+      "elo": 1458.9,
+      "matches_played": 7,
+      "wins": 2,
+      "losses": 5,
+      "win_pct": 28.6
+    },
+    "Suppanyu AVIHINGSANON": {
+      "elo": 1428.51,
+      "matches_played": 66,
+      "wins": 28,
+      "losses": 38,
+      "win_pct": 42.4
+    },
+    "LEE Cheuk Yiu": {
+      "elo": 1711.09,
+      "matches_played": 228,
+      "wins": 112,
+      "losses": 116,
+      "win_pct": 49.1
+    },
+    "NGUYEN Tien Minh": {
+      "elo": 1519.31,
+      "matches_played": 15,
+      "wins": 8,
+      "losses": 7,
+      "win_pct": 53.3
+    },
+    "Jason Anthony HO-SHUE": {
+      "elo": 1389.65,
+      "matches_played": 24,
+      "wins": 4,
+      "losses": 20,
+      "win_pct": 16.7
+    },
+    "Abhishek YELIGAR": {
+      "elo": 1443.72,
+      "matches_played": 9,
+      "wins": 2,
+      "losses": 7,
+      "win_pct": 22.2
+    },
+    "Ihsan Maulana MUSTOFA": {
+      "elo": 1460.12,
+      "matches_played": 25,
+      "wins": 10,
+      "losses": 15,
+      "win_pct": 40.0
+    },
+    "HU Yun": {
+      "elo": 1475.55,
+      "matches_played": 16,
+      "wins": 7,
+      "losses": 9,
+      "win_pct": 43.8
+    },
+    "Shesar Hiren RHUSTAVITO": {
+      "elo": 1573.62,
+      "matches_played": 120,
+      "wins": 59,
+      "losses": 61,
+      "win_pct": 49.2
+    },
+    "Panji Ahmad MAULANA": {
+      "elo": 1445.75,
+      "matches_played": 15,
+      "wins": 5,
+      "losses": 10,
+      "win_pct": 33.3
+    },
+    "Sitthikom THAMMASIN": {
+      "elo": 1415.26,
+      "matches_played": 89,
+      "wins": 34,
+      "losses": 55,
+      "win_pct": 38.2
+    },
+    "Zulfadli ZULKIFFLI": {
+      "elo": 1478.53,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Kim BRUUN": {
+      "elo": 1389.91,
+      "matches_played": 25,
+      "wins": 7,
+      "losses": 18,
+      "win_pct": 28.0
+    },
+    "Firman Abdul KHOLIK": {
+      "elo": 1493.26,
+      "matches_played": 23,
+      "wins": 11,
+      "losses": 12,
+      "win_pct": 47.8
+    },
+    "LIEW Daren": {
+      "elo": 1469.84,
+      "matches_played": 100,
+      "wins": 45,
+      "losses": 55,
+      "win_pct": 45.0
+    },
+    "Khosit PHETPRADAB": {
+      "elo": 1434.33,
+      "matches_played": 72,
+      "wins": 27,
+      "losses": 45,
+      "win_pct": 37.5
+    },
+    "WEI Nan": {
+      "elo": 1486.0,
+      "matches_played": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_pct": 40.0
+    },
+    "Adulrach NAMKUL": {
+      "elo": 1424.6,
+      "matches_played": 15,
+      "wins": 3,
+      "losses": 12,
+      "win_pct": 20.0
+    },
+    "Misha ZILBERMAN": {
+      "elo": 1308.87,
+      "matches_played": 89,
+      "wins": 23,
+      "losses": 66,
+      "win_pct": 25.8
+    },
+    "Karan Rajan RAJARAJAN": {
+      "elo": 1467.08,
+      "matches_played": 16,
+      "wins": 6,
+      "losses": 10,
+      "win_pct": 37.5
+    },
+    "Pannawit THONGNUAM": {
+      "elo": 1503.39,
+      "matches_played": 14,
+      "wins": 7,
+      "losses": 7,
+      "win_pct": 50.0
+    },
+    "TAN Jia Wei": {
+      "elo": 1488.66,
+      "matches_played": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_pct": 40.0
+    },
+    "Lucas CORVEE": {
+      "elo": 1494.99,
+      "matches_played": 39,
+      "wins": 17,
+      "losses": 22,
+      "win_pct": 43.6
+    },
+    "Tommy SUGIARTO": {
+      "elo": 1444.58,
+      "matches_played": 90,
+      "wins": 44,
+      "losses": 46,
+      "win_pct": 48.9
+    },
+    "Krishna Adi NUGRAHA": {
+      "elo": 1464.07,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Vicky Angga SAPUTRA": {
+      "elo": 1510.35,
+      "matches_played": 13,
+      "wins": 7,
+      "losses": 6,
+      "win_pct": 53.8
+    },
+    "Enzi SHAFIRA": {
+      "elo": 1484.99,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Subhankar DEY": {
+      "elo": 1342.53,
+      "matches_played": 47,
+      "wins": 13,
+      "losses": 34,
+      "win_pct": 27.7
+    },
+    "KAN Chao Yu": {
+      "elo": 1356.65,
+      "matches_played": 18,
+      "wins": 2,
+      "losses": 16,
+      "win_pct": 11.1
+    },
+    "Sony Dwi KUNCORO": {
+      "elo": 1593.05,
+      "matches_played": 28,
+      "wins": 19,
+      "losses": 9,
+      "win_pct": 67.9
+    },
+    "Vega Vio NIRWANDA": {
+      "elo": 1498.99,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Viktor AXELSEN": {
+      "elo": 1936.28,
+      "matches_played": 271,
+      "wins": 219,
+      "losses": 52,
+      "win_pct": 80.8
+    },
+    "HSU Jen Hao": {
+      "elo": 1471.34,
+      "matches_played": 27,
+      "wins": 11,
+      "losses": 16,
+      "win_pct": 40.7
+    },
+    "Sameer VERMA": {
+      "elo": 1466.0,
+      "matches_played": 106,
+      "wins": 50,
+      "losses": 56,
+      "win_pct": 47.2
+    },
+    "Kazumasa SAKAI": {
+      "elo": 1454.96,
+      "matches_played": 30,
+      "wins": 12,
+      "losses": 18,
+      "win_pct": 40.0
+    },
+    "Rasmus GEMKE": {
+      "elo": 1608.85,
+      "matches_played": 199,
+      "wins": 97,
+      "losses": 102,
+      "win_pct": 48.7
+    },
+    "Rajiv OUSEPH": {
+      "elo": 1412.36,
+      "matches_played": 19,
+      "wins": 5,
+      "losses": 14,
+      "win_pct": 26.3
+    },
+    "JEON Hyeok Jin": {
+      "elo": 1551.81,
+      "matches_played": 81,
+      "wins": 38,
+      "losses": 43,
+      "win_pct": 46.9
+    },
+    "SON Wan Ho": {
+      "elo": 1610.53,
+      "matches_played": 68,
+      "wins": 43,
+      "losses": 25,
+      "win_pct": 63.2
+    },
+    "Jonatan CHRISTIE": {
+      "elo": 1854.79,
+      "matches_played": 301,
+      "wins": 200,
+      "losses": 101,
+      "win_pct": 66.4
+    },
+    "Kanta TSUNEYAMA": {
+      "elo": 1576.69,
+      "matches_played": 136,
+      "wins": 66,
+      "losses": 70,
+      "win_pct": 48.5
+    },
+    "WANG Tzu Wei": {
+      "elo": 1510.37,
+      "matches_played": 241,
+      "wins": 103,
+      "losses": 138,
+      "win_pct": 42.7
+    },
+    "NG Ka Long Angus": {
+      "elo": 1617.86,
+      "matches_played": 250,
+      "wins": 135,
+      "losses": 115,
+      "win_pct": 54.0
+    },
+    "WONG Wing Ki Vincent": {
+      "elo": 1390.73,
+      "matches_played": 43,
+      "wins": 11,
+      "losses": 32,
+      "win_pct": 25.6
+    },
+    "Anthony Sinisuka GINTING": {
+      "elo": 1728.18,
+      "matches_played": 255,
+      "wins": 167,
+      "losses": 88,
+      "win_pct": 65.5
+    },
+    "LIN Dan": {
+      "elo": 1537.11,
+      "matches_played": 70,
+      "wins": 35,
+      "losses": 35,
+      "win_pct": 50.0
+    },
+    "Emil HOLST": {
+      "elo": 1453.09,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Anders ANTONSEN": {
+      "elo": 1825.38,
+      "matches_played": 274,
+      "wins": 183,
+      "losses": 91,
+      "win_pct": 66.8
+    },
+    "CHEN Long": {
+      "elo": 1807.99,
+      "matches_played": 88,
+      "wins": 63,
+      "losses": 25,
+      "win_pct": 71.6
+    },
+    "Brice LEVERDEZ": {
+      "elo": 1365.31,
+      "matches_played": 69,
+      "wins": 18,
+      "losses": 51,
+      "win_pct": 26.1
+    },
+    "HUANG Yu Xiang": {
+      "elo": 1529.42,
+      "matches_played": 61,
+      "wins": 27,
+      "losses": 34,
+      "win_pct": 44.3
+    },
+    "CHOU Tien Chen": {
+      "elo": 1759.88,
+      "matches_played": 394,
+      "wins": 258,
+      "losses": 136,
+      "win_pct": 65.5
+    },
+    "Hans-Kristian Solberg VITTINGHUS": {
+      "elo": 1459.38,
+      "matches_played": 89,
+      "wins": 33,
+      "losses": 56,
+      "win_pct": 37.1
+    },
+    "CHONG Wei Feng": {
+      "elo": 1435.74,
+      "matches_played": 25,
+      "wins": 9,
+      "losses": 16,
+      "win_pct": 36.0
+    },
+    "PARUPALLI Kashyap": {
+      "elo": 1492.02,
+      "matches_played": 89,
+      "wins": 40,
+      "losses": 49,
+      "win_pct": 44.9
+    },
+    "Iskandar ZULKARNAIN": {
+      "elo": 1509.72,
+      "matches_played": 20,
+      "wins": 11,
+      "losses": 9,
+      "win_pct": 55.0
+    },
+    "SOONG Joo Ven": {
+      "elo": 1532.82,
+      "matches_played": 82,
+      "wins": 45,
+      "losses": 37,
+      "win_pct": 54.9
+    },
+    "Siddharth Pratap SINGH": {
+      "elo": 1476.16,
+      "matches_played": 10,
+      "wins": 4,
+      "losses": 6,
+      "win_pct": 40.0
+    },
+    "Pratul JOSHI": {
+      "elo": 1487.04,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Bodhit JOSHI": {
+      "elo": 1499.17,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Kartikey GULSHAN KUMAR": {
+      "elo": 1412.06,
+      "matches_played": 28,
+      "wins": 10,
+      "losses": 18,
+      "win_pct": 35.7
+    },
+    "Siril VERMA": {
+      "elo": 1478.24,
+      "matches_played": 8,
+      "wins": 3,
+      "losses": 5,
+      "win_pct": 37.5
+    },
+    "K. Ajay Kumar": {
+      "elo": 1484.47,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Rahul Yadav CHITTABOINA": {
+      "elo": 1463.54,
+      "matches_played": 16,
+      "wins": 6,
+      "losses": 10,
+      "win_pct": 37.5
+    },
+    "Daniel S. Farid": {
+      "elo": 1486.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "SAI PRANEETH B.": {
+      "elo": 1451.19,
+      "matches_played": 81,
+      "wins": 34,
+      "losses": 47,
+      "win_pct": 42.0
+    },
+    "Vladimir MALKOV": {
+      "elo": 1455.32,
+      "matches_played": 18,
+      "wins": 6,
+      "losses": 12,
+      "win_pct": 33.3
+    },
+    "ZHAO Jun Peng": {
+      "elo": 1568.79,
+      "matches_played": 118,
+      "wins": 60,
+      "losses": 58,
+      "win_pct": 50.8
+    },
+    "KIDAMBI Srikanth": {
+      "elo": 1575.93,
+      "matches_played": 221,
+      "wins": 119,
+      "losses": 102,
+      "win_pct": 53.8
+    },
+    "PRANNOY H. S.": {
+      "elo": 1538.8,
+      "matches_played": 171,
+      "wins": 78,
+      "losses": 93,
+      "win_pct": 45.6
+    },
+    "Sourabh VERMA": {
+      "elo": 1451.36,
+      "matches_played": 46,
+      "wins": 20,
+      "losses": 26,
+      "win_pct": 43.5
+    },
+    "SHI Yu Qi": {
+      "elo": 1951.16,
+      "matches_played": 232,
+      "wins": 175,
+      "losses": 57,
+      "win_pct": 75.4
+    },
+    "Ajay JAYARAM": {
+      "elo": 1516.05,
+      "matches_played": 40,
+      "wins": 19,
+      "losses": 21,
+      "win_pct": 47.5
+    },
+    "QIAO Bin": {
+      "elo": 1561.07,
+      "matches_played": 14,
+      "wins": 9,
+      "losses": 5,
+      "win_pct": 64.3
+    },
+    "LEE Zii Jia": {
+      "elo": 1651.37,
+      "matches_played": 239,
+      "wins": 142,
+      "losses": 97,
+      "win_pct": 59.4
+    },
+    "Yehezkiel Fritz MAINAKY": {
+      "elo": 1426.2,
+      "matches_played": 10,
+      "wins": 2,
+      "losses": 8,
+      "win_pct": 20.0
+    },
+    "Lars SCHAENZLER": {
+      "elo": 1496.13,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Mathew FOGARTY": {
+      "elo": 1428.01,
+      "matches_played": 8,
+      "wins": 1,
+      "losses": 7,
+      "win_pct": 12.5
+    },
+    "Philipp DISCHER": {
+      "elo": 1500.0,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Michael SPENCER-SMITH": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Joel K\u00d6NIG": {
+      "elo": 1500.0,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Riichi TAKESHITA": {
+      "elo": 1546.9,
+      "matches_played": 15,
+      "wins": 10,
+      "losses": 5,
+      "win_pct": 66.7
+    },
+    "Michal ROGALSKI": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "GURUSAIDUTT R. M. V.": {
+      "elo": 1522.6,
+      "matches_played": 15,
+      "wins": 9,
+      "losses": 6,
+      "win_pct": 60.0
+    },
+    "Jan FROHLICH": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "S\u00f8ren TOFT": {
+      "elo": 1486.84,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Alexander ROOVERS": {
+      "elo": 1420.09,
+      "matches_played": 7,
+      "wins": 0,
+      "losses": 7,
+      "win_pct": 0.0
+    },
+    "Lu\u00eds Enrique PE\u00d1ALVER": {
+      "elo": 1315.9,
+      "matches_played": 31,
+      "wins": 5,
+      "losses": 26,
+      "win_pct": 16.1
+    },
+    "Yusuke ONODERA": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "WANG Yue Hang": {
+      "elo": 1406.77,
+      "matches_played": 8,
+      "wins": 0,
+      "losses": 8,
+      "win_pct": 0.0
+    },
+    "Arnaud MERKLE": {
+      "elo": 1473.06,
+      "matches_played": 67,
+      "wins": 29,
+      "losses": 38,
+      "win_pct": 43.3
+    },
+    "Takuma UEDA": {
+      "elo": 1481.51,
+      "matches_played": 6,
+      "wins": 2,
+      "losses": 4,
+      "win_pct": 33.3
+    },
+    "Kai SCHAEFER": {
+      "elo": 1397.76,
+      "matches_played": 47,
+      "wins": 14,
+      "losses": 33,
+      "win_pct": 29.8
+    },
+    "Christian KIRCHMAYR": {
+      "elo": 1466.9,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Kento MOMOTA": {
+      "elo": 1754.19,
+      "matches_played": 173,
+      "wins": 139,
+      "losses": 34,
+      "win_pct": 80.3
+    },
+    "Adam MENDREK": {
+      "elo": 1447.71,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Mark CALJOUW": {
+      "elo": 1462.05,
+      "matches_played": 73,
+      "wins": 29,
+      "losses": 44,
+      "win_pct": 39.7
+    },
+    "Yu IGARASHI": {
+      "elo": 1418.35,
+      "matches_played": 25,
+      "wins": 8,
+      "losses": 17,
+      "win_pct": 32.0
+    },
+    "Lucas CLAERBOUT": {
+      "elo": 1446.91,
+      "matches_played": 53,
+      "wins": 21,
+      "losses": 32,
+      "win_pct": 39.6
+    },
+    "Koki WATANABE": {
+      "elo": 1696.7,
+      "matches_played": 168,
+      "wins": 91,
+      "losses": 77,
+      "win_pct": 54.2
+    },
+    "Eetu HEINO": {
+      "elo": 1473.92,
+      "matches_played": 8,
+      "wins": 3,
+      "losses": 5,
+      "win_pct": 37.5
+    },
+    "Jan O JORGENSEN": {
+      "elo": 1604.92,
+      "matches_played": 61,
+      "wins": 30,
+      "losses": 31,
+      "win_pct": 49.2
+    },
+    "R\u00fcdiger GNEDT": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Kalle KOLJONEN": {
+      "elo": 1442.58,
+      "matches_played": 60,
+      "wins": 23,
+      "losses": 37,
+      "win_pct": 38.3
+    },
+    "Birger ABTS": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Alex VLAAR": {
+      "elo": 1500.0,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Dmytro ZAVADSKY": {
+      "elo": 1498.32,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "David PENG": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Wolfgang GNEDT": {
+      "elo": 1498.88,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Zvonimir DURKINJAK": {
+      "elo": 1491.24,
+      "matches_played": 7,
+      "wins": 3,
+      "losses": 4,
+      "win_pct": 42.9
+    },
+    "Valeriy ATRASHCHENKOV": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Pablo ABIAN": {
+      "elo": 1379.55,
+      "matches_played": 32,
+      "wins": 8,
+      "losses": 24,
+      "win_pct": 25.0
+    },
+    "LEE Hyun Il": {
+      "elo": 1492.42,
+      "matches_played": 27,
+      "wins": 13,
+      "losses": 14,
+      "win_pct": 48.1
+    },
+    "Kenta NISHIMOTO": {
+      "elo": 1615.59,
+      "matches_played": 241,
+      "wins": 127,
+      "losses": 114,
+      "win_pct": 52.7
+    },
+    "LEE Dong Keun": {
+      "elo": 1496.04,
+      "matches_played": 63,
+      "wins": 31,
+      "losses": 32,
+      "win_pct": 49.2
+    },
+    "LEE Chong Wei": {
+      "elo": 1553.76,
+      "matches_played": 7,
+      "wins": 5,
+      "losses": 2,
+      "win_pct": 71.4
+    },
+    "Dylan SOEDJASA": {
+      "elo": 1476.0,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Kodai NARAOKA": {
+      "elo": 1671.62,
+      "matches_played": 200,
+      "wins": 119,
+      "losses": 81,
+      "win_pct": 59.5
+    },
+    "Oscar GUO": {
+      "elo": 1488.07,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Anthony JOE": {
+      "elo": 1486.82,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Robert MANN": {
+      "elo": 1488.0,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Cham CHEN": {
+      "elo": 1476.0,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "SUN Fei Xiang": {
+      "elo": 1550.25,
+      "matches_played": 39,
+      "wins": 24,
+      "losses": 15,
+      "win_pct": 61.5
+    },
+    "REN Peng Bo": {
+      "elo": 1496.96,
+      "matches_played": 16,
+      "wins": 8,
+      "losses": 8,
+      "win_pct": 50.0
+    },
+    "Pit Seng LOW": {
+      "elo": 1478.57,
+      "matches_played": 9,
+      "wins": 3,
+      "losses": 6,
+      "win_pct": 33.3
+    },
+    "ZHOU Ze Qi": {
+      "elo": 1482.04,
+      "matches_played": 35,
+      "wins": 18,
+      "losses": 17,
+      "win_pct": 51.4
+    },
+    "LU Guang Zu": {
+      "elo": 1654.34,
+      "matches_played": 222,
+      "wins": 124,
+      "losses": 98,
+      "win_pct": 55.9
+    },
+    "HEO Kwang Hee": {
+      "elo": 1450.86,
+      "matches_played": 73,
+      "wins": 35,
+      "losses": 38,
+      "win_pct": 47.9
+    },
+    "Lakshya SEN": {
+      "elo": 1795.26,
+      "matches_played": 196,
+      "wins": 115,
+      "losses": 81,
+      "win_pct": 58.7
+    },
+    "CHEAM June Wei": {
+      "elo": 1424.18,
+      "matches_played": 99,
+      "wins": 39,
+      "losses": 60,
+      "win_pct": 39.4
+    },
+    "Milan LUDIK": {
+      "elo": 1434.63,
+      "matches_played": 8,
+      "wins": 1,
+      "losses": 7,
+      "win_pct": 12.5
+    },
+    "Niluka KARUNARATNE": {
+      "elo": 1499.18,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Abhinav MANOTA": {
+      "elo": 1456.76,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "De Jun Jackie TAN": {
+      "elo": 1487.59,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Yang SHEN": {
+      "elo": 1500.34,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Dimitri HAN": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Peter YAN": {
+      "elo": 1488.25,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Antonio LI": {
+      "elo": 1473.1,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "B. R. Sankeerth": {
+      "elo": 1426.96,
+      "matches_played": 14,
+      "wins": 4,
+      "losses": 10,
+      "win_pct": 28.6
+    },
+    "Nicholas BONKOWSKY": {
+      "elo": 1473.1,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Howard SHU": {
+      "elo": 1430.35,
+      "matches_played": 13,
+      "wins": 4,
+      "losses": 9,
+      "win_pct": 30.8
+    },
+    "Timothy CHIU": {
+      "elo": 1473.1,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Mark Shelley ALCALA": {
+      "elo": 1433.04,
+      "matches_played": 17,
+      "wins": 5,
+      "losses": 12,
+      "win_pct": 29.4
+    },
+    "Xiaodong SHENG": {
+      "elo": 1404.44,
+      "matches_played": 47,
+      "wins": 18,
+      "losses": 29,
+      "win_pct": 38.3
+    },
+    "Max WEISSKIRCHEN": {
+      "elo": 1467.71,
+      "matches_played": 26,
+      "wins": 10,
+      "losses": 16,
+      "win_pct": 38.5
+    },
+    "Grimaldy GUNAWAN": {
+      "elo": 1478.61,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "HA Young Woong": {
+      "elo": 1465.87,
+      "matches_played": 11,
+      "wins": 4,
+      "losses": 7,
+      "win_pct": 36.4
+    },
+    "Hin Shun WONG": {
+      "elo": 1434.19,
+      "matches_played": 5,
+      "wins": 0,
+      "losses": 5,
+      "win_pct": 0.0
+    },
+    "Phillips JAP": {
+      "elo": 1500.0,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Timothy LAM": {
+      "elo": 1421.45,
+      "matches_played": 6,
+      "wins": 0,
+      "losses": 6,
+      "win_pct": 0.0
+    },
+    "LEE Yun Gyu": {
+      "elo": 1455.62,
+      "matches_played": 21,
+      "wins": 8,
+      "losses": 13,
+      "win_pct": 38.1
+    },
+    "Rosario MADDALONI": {
+      "elo": 1438.14,
+      "matches_played": 5,
+      "wins": 0,
+      "losses": 5,
+      "win_pct": 0.0
+    },
+    "Toby PENTY": {
+      "elo": 1359.96,
+      "matches_played": 20,
+      "wins": 3,
+      "losses": 17,
+      "win_pct": 15.0
+    },
+    "Fabian ROTH": {
+      "elo": 1465.42,
+      "matches_played": 23,
+      "wins": 9,
+      "losses": 14,
+      "win_pct": 39.1
+    },
+    "Jacob NILSSON": {
+      "elo": 1486.77,
+      "matches_played": 9,
+      "wins": 4,
+      "losses": 5,
+      "win_pct": 44.4
+    },
+    "LU Chia Hung": {
+      "elo": 1473.41,
+      "matches_played": 39,
+      "wins": 19,
+      "losses": 20,
+      "win_pct": 48.7
+    },
+    "YANG Chih Chieh": {
+      "elo": 1475.5,
+      "matches_played": 17,
+      "wins": 8,
+      "losses": 9,
+      "win_pct": 47.1
+    },
+    "Fabio CAPONIO": {
+      "elo": 1414.1,
+      "matches_played": 13,
+      "wins": 3,
+      "losses": 10,
+      "win_pct": 23.1
+    },
+    "NG Zin Rei Ryan": {
+      "elo": 1474.92,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "LOH Kean Yew": {
+      "elo": 1688.31,
+      "matches_played": 218,
+      "wins": 125,
+      "losses": 93,
+      "win_pct": 57.3
+    },
+    "Erik Jr TIMMERMAN": {
+      "elo": 1484.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Hannes GERBERICH": {
+      "elo": 1500.0,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Alejandro ALCALA": {
+      "elo": 1472.55,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Alvaro VAZQUEZ": {
+      "elo": 1501.53,
+      "matches_played": 6,
+      "wins": 3,
+      "losses": 3,
+      "win_pct": 50.0
+    },
+    "Kari GUNNARSSON": {
+      "elo": 1452.12,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Joshua MAGEE": {
+      "elo": 1496.25,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Armand RODRIGUEZ": {
+      "elo": 1473.92,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Rasmus MESSERSCHMIDT": {
+      "elo": 1533.55,
+      "matches_played": 7,
+      "wins": 5,
+      "losses": 2,
+      "win_pct": 71.4
+    },
+    "Christo POPOV": {
+      "elo": 1814.0,
+      "matches_played": 153,
+      "wins": 83,
+      "losses": 70,
+      "win_pct": 54.2
+    },
+    "Raymond WEBSTER": {
+      "elo": 1405.75,
+      "matches_played": 7,
+      "wins": 0,
+      "losses": 7,
+      "win_pct": 0.0
+    },
+    "Manuel VAZQUEZ": {
+      "elo": 1500.0,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Raul MUST": {
+      "elo": 1485.02,
+      "matches_played": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_pct": 40.0
+    },
+    "Gergely KRAUSZ": {
+      "elo": 1468.15,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Toma Junior POPOV": {
+      "elo": 1682.01,
+      "matches_played": 167,
+      "wins": 75,
+      "losses": 92,
+      "win_pct": 44.9
+    },
+    "Henri AARNIO": {
+      "elo": 1496.31,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Felix BURESTEDT": {
+      "elo": 1425.35,
+      "matches_played": 18,
+      "wins": 5,
+      "losses": 13,
+      "win_pct": 27.8
+    },
+    "Victor SVENDSEN": {
+      "elo": 1437.79,
+      "matches_played": 39,
+      "wins": 15,
+      "losses": 24,
+      "win_pct": 38.5
+    },
+    "CHAN Yin Chak": {
+      "elo": 1496.01,
+      "matches_played": 40,
+      "wins": 19,
+      "losses": 21,
+      "win_pct": 47.5
+    },
+    "LEE Seung Hoon": {
+      "elo": 1500.52,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "LIN Yu Hsien": {
+      "elo": 1527.95,
+      "matches_played": 32,
+      "wins": 17,
+      "losses": 15,
+      "win_pct": 53.1
+    },
+    "KIM Dong Hun": {
+      "elo": 1579.77,
+      "matches_played": 26,
+      "wins": 17,
+      "losses": 9,
+      "win_pct": 65.4
+    },
+    "SON Seong Hyun": {
+      "elo": 1462.66,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "SHIH Kuei Chun": {
+      "elo": 1498.07,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Andre MARTEEN": {
+      "elo": 1464.8,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "CHI Yu Jen": {
+      "elo": 1634.46,
+      "matches_played": 123,
+      "wins": 56,
+      "losses": 67,
+      "win_pct": 45.5
+    },
+    "CHANG En Chia": {
+      "elo": 1496.83,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "HSUEH Hsuan Yi": {
+      "elo": 1509.32,
+      "matches_played": 5,
+      "wins": 3,
+      "losses": 2,
+      "win_pct": 60.0
+    },
+    "LEE Chia Hao": {
+      "elo": 1531.14,
+      "matches_played": 134,
+      "wins": 59,
+      "losses": 75,
+      "win_pct": 44.0
+    },
+    "PUI Pang Fong": {
+      "elo": 1419.36,
+      "matches_played": 12,
+      "wins": 2,
+      "losses": 10,
+      "win_pct": 16.7
+    },
+    "Shi Hang (Stephen) LAI": {
+      "elo": 1488.15,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Jingtong CHEN": {
+      "elo": 1471.41,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Pavel KOTSARENKO": {
+      "elo": 1462.74,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Siddharth JAKHAR": {
+      "elo": 1486.75,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Hemanth M.GOWDA": {
+      "elo": 1488.09,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Abhyansh SINGH": {
+      "elo": 1487.52,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Kartik JINDAL": {
+      "elo": 1498.74,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Harsheel DANI": {
+      "elo": 1512.18,
+      "matches_played": 5,
+      "wins": 3,
+      "losses": 2,
+      "win_pct": 60.0
+    },
+    "Hardik MAKKAR": {
+      "elo": 1474.48,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Kevin Arokia WALTER": {
+      "elo": 1463.05,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Siddharath THAKUR": {
+      "elo": 1475.46,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Sergey SIRANT": {
+      "elo": 1510.91,
+      "matches_played": 14,
+      "wins": 7,
+      "losses": 7,
+      "win_pct": 50.0
+    },
+    "Georges Julien PAUL": {
+      "elo": 1464.58,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Jonathan PERSSON": {
+      "elo": 1489.31,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "CHEN Shiau Cheng": {
+      "elo": 1510.89,
+      "matches_played": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_pct": 66.7
+    },
+    "Niccolo TAGLE": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Krzysztof JAKOWCZUK": {
+      "elo": 1487.57,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "YIM Jong Woo": {
+      "elo": 1487.96,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Maxime MOREELS": {
+      "elo": 1445.46,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "LIU Hai Chao": {
+      "elo": 1503.23,
+      "matches_played": 6,
+      "wins": 3,
+      "losses": 3,
+      "win_pct": 50.0
+    },
+    "Saran JAMSRI": {
+      "elo": 1508.29,
+      "matches_played": 13,
+      "wins": 6,
+      "losses": 7,
+      "win_pct": 46.2
+    },
+    "Elias BRACKE": {
+      "elo": 1462.55,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "YEOH Seng Zoe": {
+      "elo": 1440.81,
+      "matches_played": 10,
+      "wins": 2,
+      "losses": 8,
+      "win_pct": 20.0
+    },
+    "Syabda Perkasa BELAWA": {
+      "elo": 1487.66,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Ikhsan Leonardo Imanuel RUMBAY": {
+      "elo": 1477.86,
+      "matches_played": 11,
+      "wins": 4,
+      "losses": 7,
+      "win_pct": 36.4
+    },
+    "Daniel FAN": {
+      "elo": 1480.44,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Gatjra Piliang Fiqihilahi CUPU": {
+      "elo": 1484.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "BERNAT AMAYA": {
+      "elo": 1485.62,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Iikka HEINO": {
+      "elo": 1517.41,
+      "matches_played": 6,
+      "wins": 4,
+      "losses": 2,
+      "win_pct": 66.7
+    },
+    "Mohamed Abderrahime BELARBI": {
+      "elo": 1475.92,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Adel HAMEK": {
+      "elo": 1481.15,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Ade Resky DWICAHYO": {
+      "elo": 1387.64,
+      "matches_played": 37,
+      "wins": 12,
+      "losses": 25,
+      "win_pct": 32.4
+    },
+    "Emre LALE": {
+      "elo": 1451.47,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Tobias KUENZI": {
+      "elo": 1432.21,
+      "matches_played": 9,
+      "wins": 1,
+      "losses": 8,
+      "win_pct": 11.1
+    },
+    "Luka WRABER": {
+      "elo": 1445.49,
+      "matches_played": 7,
+      "wins": 1,
+      "losses": 6,
+      "win_pct": 14.3
+    },
+    "Aneeth Kumar REPUDI": {
+      "elo": 1483.61,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Sarath DUNNA": {
+      "elo": 1498.42,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Anant Shivam JINDAL": {
+      "elo": 1497.23,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Satinder MALIK": {
+      "elo": 1486.46,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Gurpartap Singh DHALIWAL": {
+      "elo": 1498.96,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Rajat RATHORE": {
+      "elo": 1486.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "GOH Giap Chin": {
+      "elo": 1484.96,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Vinson CHIU": {
+      "elo": 1471.24,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Brian YANG": {
+      "elo": 1482.77,
+      "matches_played": 134,
+      "wins": 48,
+      "losses": 86,
+      "win_pct": 35.8
+    },
+    "Cesar Adonis BRITO GONZALEZ": {
+      "elo": 1468.62,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "LIN Chun-Yi": {
+      "elo": 1828.24,
+      "matches_played": 184,
+      "wins": 118,
+      "losses": 66,
+      "win_pct": 64.1
+    },
+    "Lino MUNOZ": {
+      "elo": 1471.24,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "WENG Hong Yang": {
+      "elo": 1687.06,
+      "matches_played": 135,
+      "wins": 79,
+      "losses": 56,
+      "win_pct": 58.5
+    },
+    "Nicholas Robert Henson WALLER": {
+      "elo": 1471.24,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "LI Shi Feng": {
+      "elo": 1813.95,
+      "matches_played": 186,
+      "wins": 120,
+      "losses": 66,
+      "win_pct": 64.5
+    },
+    "SU Li Yang": {
+      "elo": 1490.63,
+      "matches_played": 106,
+      "wins": 42,
+      "losses": 64,
+      "win_pct": 39.6
+    },
+    "Kar Lung CHUN": {
+      "elo": 1368.24,
+      "matches_played": 12,
+      "wins": 0,
+      "losses": 12,
+      "win_pct": 0.0
+    },
+    "YANG Yang": {
+      "elo": 1499.72,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "CHEN Chi Ting": {
+      "elo": 1562.72,
+      "matches_played": 15,
+      "wins": 10,
+      "losses": 5,
+      "win_pct": 66.7
+    },
+    "Jia Wei Joel KOH": {
+      "elo": 1466.18,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "YU Sheng Po": {
+      "elo": 1512.2,
+      "matches_played": 7,
+      "wins": 4,
+      "losses": 3,
+      "win_pct": 57.1
+    },
+    "LIN Chia Hsuan": {
+      "elo": 1471.29,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "HUANG Ping-Hsien": {
+      "elo": 1432.58,
+      "matches_played": 30,
+      "wins": 10,
+      "losses": 20,
+      "win_pct": 33.3
+    },
+    "CHOI JIHOON": {
+      "elo": 1430.17,
+      "matches_played": 11,
+      "wins": 2,
+      "losses": 9,
+      "win_pct": 18.2
+    },
+    "Vladimir IVANOV": {
+      "elo": 1468.38,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Jeffrey LAM": {
+      "elo": 1487.1,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "LIU Wei Chi": {
+      "elo": 1476.79,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Aryamann TANDON": {
+      "elo": 1487.71,
+      "matches_played": 9,
+      "wins": 4,
+      "losses": 5,
+      "win_pct": 44.4
+    },
+    "Raghu MARISWAMY": {
+      "elo": 1468.59,
+      "matches_played": 9,
+      "wins": 3,
+      "losses": 6,
+      "win_pct": 33.3
+    },
+    "Kiran GEORGE": {
+      "elo": 1489.61,
+      "matches_played": 100,
+      "wins": 39,
+      "losses": 61,
+      "win_pct": 39.0
+    },
+    "Alap MISHRA": {
+      "elo": 1474.32,
+      "matches_played": 18,
+      "wins": 8,
+      "losses": 10,
+      "win_pct": 44.4
+    },
+    "Kaushal DHARMAMER": {
+      "elo": 1489.65,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Ansal YADAV": {
+      "elo": 1500.36,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "B.M.Rahul BHARADWAJ": {
+      "elo": 1484.07,
+      "matches_played": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_pct": 40.0
+    },
+    "Nhat NGUYEN": {
+      "elo": 1574.1,
+      "matches_played": 120,
+      "wins": 48,
+      "losses": 72,
+      "win_pct": 40.0
+    },
+    "Ivan VALENZUELA": {
+      "elo": 1467.29,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Sergi ALCALA": {
+      "elo": 1496.47,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Jofre COMELLA": {
+      "elo": 1471.24,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "CHANG Ching-Sheng": {
+      "elo": 1528.4,
+      "matches_played": 6,
+      "wins": 4,
+      "losses": 2,
+      "win_pct": 66.7
+    },
+    "Oriol ALTIMIRA": {
+      "elo": 1498.55,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Artem POCHTAROV": {
+      "elo": 1473.11,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Carlos PIRIS": {
+      "elo": 1485.88,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Jeppe BRUUN": {
+      "elo": 1489.42,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Alex LANE": {
+      "elo": 1483.24,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Joran KWEEKEL": {
+      "elo": 1520.33,
+      "matches_played": 14,
+      "wins": 8,
+      "losses": 6,
+      "win_pct": 57.1
+    },
+    "Ditlev Jaeger HOLM": {
+      "elo": 1501.6,
+      "matches_played": 22,
+      "wins": 10,
+      "losses": 12,
+      "win_pct": 45.5
+    },
+    "Mads CHRISTOPHERSEN": {
+      "elo": 1448.42,
+      "matches_played": 47,
+      "wins": 18,
+      "losses": 29,
+      "win_pct": 38.3
+    },
+    "Magnus JOHANNESEN": {
+      "elo": 1507.54,
+      "matches_played": 90,
+      "wins": 41,
+      "losses": 49,
+      "win_pct": 45.6
+    },
+    "Johnnie TORJUSSEN": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "NG Tze Yong": {
+      "elo": 1634.31,
+      "matches_played": 73,
+      "wins": 40,
+      "losses": 33,
+      "win_pct": 54.8
+    },
+    "Priyanshu RAJAWAT": {
+      "elo": 1486.91,
+      "matches_played": 88,
+      "wins": 41,
+      "losses": 47,
+      "win_pct": 46.6
+    },
+    "Adham Hatem ELGAMAL": {
+      "elo": 1455.72,
+      "matches_played": 8,
+      "wins": 2,
+      "losses": 6,
+      "win_pct": 25.0
+    },
+    "Buwaneka GOONETHILLEKA": {
+      "elo": 1487.05,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "DANYLO BOSNIUK": {
+      "elo": 1437.37,
+      "matches_played": 9,
+      "wins": 2,
+      "losses": 7,
+      "win_pct": 22.2
+    },
+    "Julien CARRAGGI": {
+      "elo": 1443.24,
+      "matches_played": 64,
+      "wins": 22,
+      "losses": 42,
+      "win_pct": 34.4
+    },
+    "S.Sankar Muthusamy SUBRAMANIAN": {
+      "elo": 1394.39,
+      "matches_played": 73,
+      "wins": 26,
+      "losses": 47,
+      "win_pct": 35.6
+    },
+    "Jia Heng Jason TEH": {
+      "elo": 1586.86,
+      "matches_played": 107,
+      "wins": 53,
+      "losses": 54,
+      "win_pct": 49.5
+    },
+    "Youcef Sabri MEDEL": {
+      "elo": 1432.78,
+      "matches_played": 6,
+      "wins": 0,
+      "losses": 6,
+      "win_pct": 0.0
+    },
+    "Koceila MAMMERI": {
+      "elo": 1466.62,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Enogat ROY": {
+      "elo": 1487.31,
+      "matches_played": 22,
+      "wins": 11,
+      "losses": 11,
+      "win_pct": 50.0
+    },
+    "Jan LOUDA": {
+      "elo": 1468.27,
+      "matches_played": 31,
+      "wins": 13,
+      "losses": 18,
+      "win_pct": 41.9
+    },
+    "JEONG Min Seon": {
+      "elo": 1553.94,
+      "matches_played": 16,
+      "wins": 10,
+      "losses": 6,
+      "win_pct": 62.5
+    },
+    "CHO Geon Yeop": {
+      "elo": 1548.04,
+      "matches_played": 28,
+      "wins": 15,
+      "losses": 13,
+      "win_pct": 53.6
+    },
+    "YOO Tae Bin": {
+      "elo": 1482.62,
+      "matches_played": 15,
+      "wins": 6,
+      "losses": 9,
+      "win_pct": 40.0
+    },
+    "LEE Suk Chan": {
+      "elo": 1486.81,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "KIM Joo Wan": {
+      "elo": 1486.7,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "PARK Sang Yong": {
+      "elo": 1506.65,
+      "matches_played": 10,
+      "wins": 5,
+      "losses": 5,
+      "win_pct": 50.0
+    },
+    "Sholeh AIDIL": {
+      "elo": 1474.3,
+      "matches_played": 41,
+      "wins": 17,
+      "losses": 24,
+      "win_pct": 41.5
+    },
+    "Andi Fadel MUHAMMAD": {
+      "elo": 1494.68,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Classius Chris BELANDRO": {
+      "elo": 1467.21,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "LEI Lan Xi": {
+      "elo": 1613.33,
+      "matches_played": 79,
+      "wins": 43,
+      "losses": 36,
+      "win_pct": 54.4
+    },
+    "Kevin CORDON": {
+      "elo": 1429.04,
+      "matches_played": 6,
+      "wins": 0,
+      "losses": 6,
+      "win_pct": 0.0
+    },
+    "Christian ADINATA": {
+      "elo": 1568.21,
+      "matches_played": 25,
+      "wins": 15,
+      "losses": 10,
+      "win_pct": 60.0
+    },
+    "LIAO Jhuo-Fu": {
+      "elo": 1466.02,
+      "matches_played": 56,
+      "wins": 26,
+      "losses": 30,
+      "win_pct": 46.4
+    },
+    "Enrico Keoni ASUNCION": {
+      "elo": 1462.61,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "LIN Kuan-Ting": {
+      "elo": 1463.75,
+      "matches_played": 7,
+      "wins": 2,
+      "losses": 5,
+      "win_pct": 28.6
+    },
+    "LIM Chong King": {
+      "elo": 1472.54,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "KOK Jing Hong": {
+      "elo": 1479.05,
+      "matches_played": 33,
+      "wins": 16,
+      "losses": 17,
+      "win_pct": 48.5
+    },
+    "Milan DRATVA": {
+      "elo": 1460.76,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Michael SU": {
+      "elo": 1449.52,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Ferry KURNIAWAN": {
+      "elo": 1500.0,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Rio AGUSTINO": {
+      "elo": 1518.03,
+      "matches_played": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_pct": 66.7
+    },
+    "Emmanuel STEPHEN SAM": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Xing Huong GOH": {
+      "elo": 1487.62,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Ephraim STEPHEN SAM": {
+      "elo": 1502.42,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Brent GUO": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Ricky CHENG": {
+      "elo": 1475.46,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Adam DOLMAN": {
+      "elo": 1491.7,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Jacob SCHUELER": {
+      "elo": 1491.08,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Jie Ying CHAN": {
+      "elo": 1544.0,
+      "matches_played": 7,
+      "wins": 5,
+      "losses": 2,
+      "win_pct": 71.4
+    },
+    "Nathan TANG": {
+      "elo": 1504.3,
+      "matches_played": 7,
+      "wins": 3,
+      "losses": 4,
+      "win_pct": 42.9
+    },
+    "Samuel HSIAO": {
+      "elo": 1501.76,
+      "matches_played": 6,
+      "wins": 3,
+      "losses": 3,
+      "win_pct": 50.0
+    },
+    "Alex LANIER": {
+      "elo": 1846.96,
+      "matches_played": 103,
+      "wins": 71,
+      "losses": 32,
+      "win_pct": 68.9
+    },
+    "Niklas KRAMER": {
+      "elo": 1487.18,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Julien SCHEIWILLER": {
+      "elo": 1473.15,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Patrick ZBINDEN": {
+      "elo": 1499.9,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Meiraba Luwang MAISNAM": {
+      "elo": 1502.73,
+      "matches_played": 21,
+      "wins": 9,
+      "losses": 12,
+      "win_pct": 42.9
+    },
+    "Nicolas A. MUELLER": {
+      "elo": 1487.99,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Jonathan MATIAS": {
+      "elo": 1427.38,
+      "matches_played": 16,
+      "wins": 5,
+      "losses": 11,
+      "win_pct": 31.2
+    },
+    "Uriel Francisco CANJURA ARTIGA": {
+      "elo": 1448.04,
+      "matches_played": 9,
+      "wins": 2,
+      "losses": 7,
+      "win_pct": 22.2
+    },
+    "Mohamad Hafiz MOHAMED SIKKANDER": {
+      "elo": 1484.89,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Rohan MIDHA": {
+      "elo": 1450.95,
+      "matches_played": 6,
+      "wins": 1,
+      "losses": 5,
+      "win_pct": 16.7
+    },
+    "Harshit AGGARWAL": {
+      "elo": 1475.87,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "LEE Shun Yang": {
+      "elo": 1487.91,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "HUANG Yu Kai": {
+      "elo": 1406.5,
+      "matches_played": 43,
+      "wins": 13,
+      "losses": 30,
+      "win_pct": 30.2
+    },
+    "CHANG Shih-Chieh": {
+      "elo": 1499.92,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "KUO Kuan Lin": {
+      "elo": 1537.86,
+      "matches_played": 45,
+      "wins": 25,
+      "losses": 20,
+      "win_pct": 55.6
+    },
+    "Sathish Kumar KARUNAKARAN": {
+      "elo": 1447.71,
+      "matches_played": 32,
+      "wins": 12,
+      "losses": 20,
+      "win_pct": 37.5
+    },
+    "Kevin BARKMAN": {
+      "elo": 1472.46,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Lai Yin CHUNG": {
+      "elo": 1468.68,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "John LI": {
+      "elo": 1485.28,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Jack YU": {
+      "elo": 1471.12,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Jackson YANG": {
+      "elo": 1486.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Justin MA": {
+      "elo": 1490.1,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Davi SILVA": {
+      "elo": 1473.77,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Job CASTILLO": {
+      "elo": 1487.4,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Koo TAKAHASHI": {
+      "elo": 1560.06,
+      "matches_played": 57,
+      "wins": 32,
+      "losses": 25,
+      "win_pct": 56.1
+    },
+    "Riku HATANO": {
+      "elo": 1546.44,
+      "matches_played": 34,
+      "wins": 18,
+      "losses": 16,
+      "win_pct": 52.9
+    },
+    "Takuma OBAYASHI": {
+      "elo": 1491.5,
+      "matches_played": 49,
+      "wins": 20,
+      "losses": 29,
+      "win_pct": 40.8
+    },
+    "Yushi TANAKA": {
+      "elo": 1742.56,
+      "matches_played": 97,
+      "wins": 56,
+      "losses": 41,
+      "win_pct": 57.7
+    },
+    "KANG Hyung Seok": {
+      "elo": 1486.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "CHOI Pyeong Gang": {
+      "elo": 1492.05,
+      "matches_played": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_pct": 40.0
+    },
+    "Shashwat DALAL": {
+      "elo": 1449.32,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "TAN Jia Jie": {
+      "elo": 1426.87,
+      "matches_played": 18,
+      "wins": 6,
+      "losses": 12,
+      "win_pct": 33.3
+    },
+    "Kah Kit KAN": {
+      "elo": 1485.44,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Kai Chen TEOH": {
+      "elo": 1485.52,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Takeru KAI": {
+      "elo": 1443.21,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Ricky TANG": {
+      "elo": 1547.28,
+      "matches_played": 9,
+      "wins": 6,
+      "losses": 3,
+      "win_pct": 66.7
+    },
+    "Keith Mark EDISON": {
+      "elo": 1486.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Ytharth MADAAN": {
+      "elo": 1481.14,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Shaurya MADAAN": {
+      "elo": 1485.61,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Jason GUNAWAN": {
+      "elo": 1573.35,
+      "matches_played": 84,
+      "wins": 49,
+      "losses": 35,
+      "win_pct": 58.3
+    },
+    "Ravi RAVI": {
+      "elo": 1473.62,
+      "matches_played": 8,
+      "wins": 3,
+      "losses": 5,
+      "win_pct": 37.5
+    },
+    "Joakim OLDORFF": {
+      "elo": 1411.17,
+      "matches_played": 24,
+      "wins": 6,
+      "losses": 18,
+      "win_pct": 25.0
+    },
+    "Collins Valentine FILIMON": {
+      "elo": 1463.79,
+      "matches_played": 9,
+      "wins": 3,
+      "losses": 6,
+      "win_pct": 33.3
+    },
+    "Markus BARTH": {
+      "elo": 1452.43,
+      "matches_played": 6,
+      "wins": 1,
+      "losses": 5,
+      "win_pct": 16.7
+    },
+    "Giovanni TOTI": {
+      "elo": 1420.7,
+      "matches_played": 10,
+      "wins": 1,
+      "losses": 9,
+      "win_pct": 10.0
+    },
+    "PHONE Pyae NAING": {
+      "elo": 1479.73,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Alwi FARHAN": {
+      "elo": 1836.33,
+      "matches_played": 111,
+      "wins": 73,
+      "losses": 38,
+      "win_pct": 65.8
+    },
+    "Ryoma MURAMOTO": {
+      "elo": 1471.87,
+      "matches_played": 6,
+      "wins": 2,
+      "losses": 4,
+      "win_pct": 33.3
+    },
+    "Anuoluwapo Juwon OPEYORI": {
+      "elo": 1474.05,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Dmitriy PANARIN": {
+      "elo": 1414.75,
+      "matches_played": 15,
+      "wins": 3,
+      "losses": 12,
+      "win_pct": 20.0
+    },
+    "WANG Po-Wei": {
+      "elo": 1574.53,
+      "matches_played": 51,
+      "wins": 26,
+      "losses": 25,
+      "win_pct": 51.0
+    },
+    "Justin HOH": {
+      "elo": 1511.7,
+      "matches_played": 63,
+      "wins": 31,
+      "losses": 32,
+      "win_pct": 49.2
+    },
+    "Dominik KWINTA": {
+      "elo": 1486.58,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Ratchaphol SRITHONG": {
+      "elo": 1475.19,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Mikolaj SZYMANOWSKI": {
+      "elo": 1476.01,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Daniil DUBOVENKO": {
+      "elo": 1553.58,
+      "matches_played": 31,
+      "wins": 15,
+      "losses": 16,
+      "win_pct": 48.4
+    },
+    "Alvaro LEAL": {
+      "elo": 1487.63,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "ONG Zhen Yi": {
+      "elo": 1475.02,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Ayush SHETTY": {
+      "elo": 1595.23,
+      "matches_played": 79,
+      "wins": 41,
+      "losses": 38,
+      "win_pct": 51.9
+    },
+    "Puritat ARREE": {
+      "elo": 1442.74,
+      "matches_played": 5,
+      "wins": 0,
+      "losses": 5,
+      "win_pct": 0.0
+    },
+    "Panitchaphon TEERARATSAKUL": {
+      "elo": 1806.29,
+      "matches_played": 77,
+      "wins": 49,
+      "losses": 28,
+      "win_pct": 63.6
+    },
+    "Saket THAVANANI": {
+      "elo": 1442.31,
+      "matches_played": 5,
+      "wins": 0,
+      "losses": 5,
+      "win_pct": 0.0
+    },
+    "Luis Armando MONTOYA NAVARRO": {
+      "elo": 1504.72,
+      "matches_played": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_pct": 66.7
+    },
+    "Linden WANG": {
+      "elo": 1489.22,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Shaurya GULLAIYA": {
+      "elo": 1448.8,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "WANG Zheng Xing": {
+      "elo": 1589.64,
+      "matches_played": 61,
+      "wins": 31,
+      "losses": 30,
+      "win_pct": 50.8
+    },
+    "Victor \u00f8rding KAUFFMANN": {
+      "elo": 1463.58,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "Victor LAI": {
+      "elo": 1821.18,
+      "matches_played": 51,
+      "wins": 34,
+      "losses": 17,
+      "win_pct": 66.7
+    },
+    "Joshua YANG": {
+      "elo": 1486.25,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Timothy LOCK": {
+      "elo": 1465.55,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Graydon ROBB": {
+      "elo": 1485.46,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Larry PONG": {
+      "elo": 1461.6,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "Imran WADIA": {
+      "elo": 1487.02,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Garret TAN": {
+      "elo": 1483.69,
+      "matches_played": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_pct": 40.0
+    },
+    "KIM DongHun": {
+      "elo": 1503.15,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Benedict CHEN": {
+      "elo": 1457.88,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Saneeth DAYANAND": {
+      "elo": 1452.33,
+      "matches_played": 13,
+      "wins": 4,
+      "losses": 9,
+      "win_pct": 30.8
+    },
+    "Nachakorn PUSRI": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "HUAN Kai Hern": {
+      "elo": 1501.93,
+      "matches_played": 11,
+      "wins": 7,
+      "losses": 4,
+      "win_pct": 63.6
+    },
+    "HUANG Yu": {
+      "elo": 1501.83,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Cheng-Han TSAI": {
+      "elo": 1487.94,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "KING Kien Hwa": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "CHENG Kai": {
+      "elo": 1488.69,
+      "matches_played": 9,
+      "wins": 4,
+      "losses": 5,
+      "win_pct": 44.4
+    },
+    "TING Yen-Chen": {
+      "elo": 1538.17,
+      "matches_played": 30,
+      "wins": 18,
+      "losses": 12,
+      "win_pct": 60.0
+    },
+    "Tarun Reddy KATAM": {
+      "elo": 1464.64,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Yohanes Saut MARCELLYNO": {
+      "elo": 1462.32,
+      "matches_played": 22,
+      "wins": 9,
+      "losses": 13,
+      "win_pct": 40.9
+    },
+    "Heng Lin NGAN": {
+      "elo": 1495.02,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Adrian King-Sun MAR": {
+      "elo": 1485.38,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "LEUNG Ka Yau": {
+      "elo": 1484.78,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Manav CHOUDHARY": {
+      "elo": 1469.9,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "Oleksii TITOV": {
+      "elo": 1462.92,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Jhonatan WU ZHENG": {
+      "elo": 1487.06,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Tharun MANNEPALLI": {
+      "elo": 1543.49,
+      "matches_played": 58,
+      "wins": 28,
+      "losses": 30,
+      "win_pct": 48.3
+    },
+    "Keita MAKINO": {
+      "elo": 1510.03,
+      "matches_played": 8,
+      "wins": 4,
+      "losses": 4,
+      "win_pct": 50.0
+    },
+    "LIU Liang": {
+      "elo": 1570.09,
+      "matches_played": 11,
+      "wins": 8,
+      "losses": 3,
+      "win_pct": 72.7
+    },
+    "Mads Juel M\u00d8LLER": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Aaron SONNENSCHEIN": {
+      "elo": 1506.49,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Valentin SINGER": {
+      "elo": 1475.76,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Kian-Yu OEI": {
+      "elo": 1480.06,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Harry HUANG": {
+      "elo": 1478.98,
+      "matches_played": 12,
+      "wins": 5,
+      "losses": 7,
+      "win_pct": 41.7
+    },
+    "DONG Tian Yao": {
+      "elo": 1556.36,
+      "matches_played": 25,
+      "wins": 15,
+      "losses": 10,
+      "win_pct": 60.0
+    },
+    "KIM Tae Rim": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "ZHU Xuan Chen": {
+      "elo": 1669.29,
+      "matches_played": 51,
+      "wins": 38,
+      "losses": 13,
+      "win_pct": 74.5
+    },
+    "WOO Seung Hoon": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "KIM Byung Jae": {
+      "elo": 1494.53,
+      "matches_played": 6,
+      "wins": 3,
+      "losses": 3,
+      "win_pct": 50.0
+    },
+    "DO Dong Wook": {
+      "elo": 1511.61,
+      "matches_played": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_pct": 66.7
+    },
+    "KIM Hae Deun": {
+      "elo": 1503.99,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "NGUYEN Hai Dang": {
+      "elo": 1485.98,
+      "matches_played": 17,
+      "wins": 7,
+      "losses": 10,
+      "win_pct": 41.2
+    },
+    "Minoru KOGA": {
+      "elo": 1546.11,
+      "matches_played": 19,
+      "wins": 11,
+      "losses": 8,
+      "win_pct": 57.9
+    },
+    "Shogo OGAWA": {
+      "elo": 1491.88,
+      "matches_played": 27,
+      "wins": 11,
+      "losses": 16,
+      "win_pct": 40.7
+    },
+    "Vishal VASUDEVAN": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Rasindu HENDAHEWA": {
+      "elo": 1499.97,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Abhishek SAINI": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Pranay KATTA": {
+      "elo": 1487.1,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Siddhanth GUPTA": {
+      "elo": 1481.13,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Rithvik Sanjeevi SATISH KUMAR": {
+      "elo": 1428.27,
+      "matches_played": 17,
+      "wins": 5,
+      "losses": 12,
+      "win_pct": 29.4
+    },
+    "Darshan PUJARI": {
+      "elo": 1473.46,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Bharat RAGHAV": {
+      "elo": 1497.34,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Orijit CHALIHA": {
+      "elo": 1500.56,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Viren NETTASINGHE": {
+      "elo": 1486.1,
+      "matches_played": 14,
+      "wins": 6,
+      "losses": 8,
+      "win_pct": 42.9
+    },
+    "Adriano VIALE": {
+      "elo": 1473.32,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Wongsup WONGSUP-IN": {
+      "elo": 1487.17,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Moh. Zaki UBAIDILLAH": {
+      "elo": 1724.12,
+      "matches_played": 43,
+      "wins": 31,
+      "losses": 12,
+      "win_pct": 72.1
+    },
+    "Eogene EWE": {
+      "elo": 1557.6,
+      "matches_played": 27,
+      "wins": 15,
+      "losses": 12,
+      "win_pct": 55.6
+    },
+    "Matthias KICKLITZ": {
+      "elo": 1470.02,
+      "matches_played": 7,
+      "wins": 2,
+      "losses": 5,
+      "win_pct": 28.6
+    },
+    "Mathias SOLGAARD": {
+      "elo": 1487.27,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Rafael GAVOIS": {
+      "elo": 1501.9,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Cholan KAYAN": {
+      "elo": 1490.45,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Bruno CARVALHO": {
+      "elo": 1486.65,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Manraj SINGH": {
+      "elo": 1459.03,
+      "matches_played": 11,
+      "wins": 3,
+      "losses": 8,
+      "win_pct": 27.3
+    },
+    "HU Zhe An": {
+      "elo": 1717.08,
+      "matches_played": 38,
+      "wins": 27,
+      "losses": 11,
+      "win_pct": 71.1
+    },
+    "Anirv Reddy CHAMAKURA": {
+      "elo": 1487.5,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Dumindu ABEYWICKRAMA": {
+      "elo": 1487.52,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Joshua NGUYEN": {
+      "elo": 1473.37,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Kavin Thangam KAVIN": {
+      "elo": 1480.82,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "TEH Jin Hong": {
+      "elo": 1477.32,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Zewei XIE": {
+      "elo": 1486.5,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Ethan ROSE": {
+      "elo": 1489.1,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Dicky Dwi PANGESTU": {
+      "elo": 1456.16,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "CHO Hyeon Woo": {
+      "elo": 1519.43,
+      "matches_played": 4,
+      "wins": 3,
+      "losses": 1,
+      "win_pct": 75.0
+    },
+    "Jan Jireh LEE": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Yi LIU": {
+      "elo": 1488.34,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Sam YUAN": {
+      "elo": 1471.1,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Riki TAKEI": {
+      "elo": 1521.5,
+      "matches_played": 9,
+      "wins": 5,
+      "losses": 4,
+      "win_pct": 55.6
+    },
+    "Yudai OKIMOTO": {
+      "elo": 1630.95,
+      "matches_played": 20,
+      "wins": 14,
+      "losses": 6,
+      "win_pct": 70.0
+    },
+    "Guanchao CHEN": {
+      "elo": 1471.18,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Cheuk Hei LAU": {
+      "elo": 1473.13,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Asher Jing Jie OOI": {
+      "elo": 1566.66,
+      "matches_played": 8,
+      "wins": 6,
+      "losses": 2,
+      "win_pct": 75.0
+    },
+    "Haoxuan XIA": {
+      "elo": 1498.65,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Pushkal IRUSUMALLA": {
+      "elo": 1496.91,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Jayden LIM": {
+      "elo": 1526.74,
+      "matches_played": 6,
+      "wins": 4,
+      "losses": 2,
+      "win_pct": 66.7
+    },
+    "Allen FANG": {
+      "elo": 1473.13,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Michael TAM": {
+      "elo": 1500.0,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Carter WEI": {
+      "elo": 1473.13,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Billy LI": {
+      "elo": 1472.26,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Edward LAU": {
+      "elo": 1472.59,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Govind KRISHNA": {
+      "elo": 1499.14,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Arya BHIVPATHAKI": {
+      "elo": 1509.67,
+      "matches_played": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_pct": 66.7
+    },
+    "Ginpaul SONNA": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Tushar SUVEER": {
+      "elo": 1470.31,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Nicholas RAJ": {
+      "elo": 1486.86,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Naren Shankar IYER": {
+      "elo": 1500.0,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Gagan BALYAN": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Abhinav THAKUR": {
+      "elo": 1510.73,
+      "matches_played": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_pct": 66.7
+    },
+    "Lakshay SHARMA": {
+      "elo": 1487.77,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Muhamad YUSUF": {
+      "elo": 1531.43,
+      "matches_played": 17,
+      "wins": 8,
+      "losses": 9,
+      "win_pct": 47.1
+    },
+    "Prahdiska Bagas SHUJIWO": {
+      "elo": 1522.0,
+      "matches_played": 17,
+      "wins": 8,
+      "losses": 9,
+      "win_pct": 47.1
+    },
+    "WANG Yu-Kai": {
+      "elo": 1554.03,
+      "matches_played": 18,
+      "wins": 12,
+      "losses": 6,
+      "win_pct": 66.7
+    },
+    "Aria DINATA": {
+      "elo": 1490.13,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Marcus KRUSE": {
+      "elo": 1487.67,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Adith KARTHIKEYAN PRIYA": {
+      "elo": 1493.52,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Iljo VAN DELSEN": {
+      "elo": 1488.88,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Yaro VAN DELSEN": {
+      "elo": 1487.8,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Patcharakit APIRATCHATASET": {
+      "elo": 1502.96,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Tanawat YIMJIT": {
+      "elo": 1486.57,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Utchan RUAYSAP": {
+      "elo": 1485.79,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Ming Hong LIM": {
+      "elo": 1499.68,
+      "matches_played": 6,
+      "wins": 3,
+      "losses": 3,
+      "win_pct": 50.0
+    },
+    "Hein HTUT": {
+      "elo": 1499.51,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Rounak CHOUHAN": {
+      "elo": 1547.87,
+      "matches_played": 8,
+      "wins": 6,
+      "losses": 2,
+      "win_pct": 75.0
+    },
+    "Zhe Ying WU": {
+      "elo": 1522.03,
+      "matches_played": 6,
+      "wins": 4,
+      "losses": 2,
+      "win_pct": 66.7
+    },
+    "Richie Duta RICHARDO": {
+      "elo": 1505.62,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Yanqing WANG": {
+      "elo": 1484.69,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Eason WONG": {
+      "elo": 1487.5,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "William B\u00d8GEBJERG": {
+      "elo": 1489.06,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    }
+  },
+  "WS": {
+    "Benyapa AIMSAARD": {
+      "elo": 1454.68,
+      "matches_played": 7,
+      "wins": 1,
+      "losses": 6,
+      "win_pct": 14.3
+    },
+    "Chasinee KOREPAP": {
+      "elo": 1498.2,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Kristina SILICH": {
+      "elo": 1474.97,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Nuntakarn AIMSAARD": {
+      "elo": 1474.32,
+      "matches_played": 6,
+      "wins": 2,
+      "losses": 4,
+      "win_pct": 33.3
+    },
+    "Piramon CHAMNAKTAN": {
+      "elo": 1474.97,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Mattana HEMRACHATANUN": {
+      "elo": 1473.13,
+      "matches_played": 10,
+      "wins": 4,
+      "losses": 6,
+      "win_pct": 40.0
+    },
+    "Supanida KATETHONG": {
+      "elo": 1651.8,
+      "matches_played": 209,
+      "wins": 111,
+      "losses": 98,
+      "win_pct": 53.1
+    },
+    "Manassanan LERTHATTASIN": {
+      "elo": 1521.57,
+      "matches_played": 6,
+      "wins": 4,
+      "losses": 2,
+      "win_pct": 66.7
+    },
+    "Nitchaon JINDAPOL": {
+      "elo": 1548.45,
+      "matches_played": 77,
+      "wins": 41,
+      "losses": 36,
+      "win_pct": 53.2
+    },
+    "Mugdha AGREY": {
+      "elo": 1420.62,
+      "matches_played": 23,
+      "wins": 7,
+      "losses": 16,
+      "win_pct": 30.4
+    },
+    "Febby ANGGUNI": {
+      "elo": 1474.97,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Gregoria Mariska TUNJUNG": {
+      "elo": 1724.51,
+      "matches_played": 209,
+      "wins": 118,
+      "losses": 91,
+      "win_pct": 56.5
+    },
+    "Sai Uttejitha Rao CHUKKA": {
+      "elo": 1404.33,
+      "matches_played": 19,
+      "wins": 4,
+      "losses": 15,
+      "win_pct": 21.1
+    },
+    "Yulia Yosephine SUSANTO": {
+      "elo": 1415.01,
+      "matches_played": 36,
+      "wins": 13,
+      "losses": 23,
+      "win_pct": 36.1
+    },
+    "CHUA Hui Zhen Grace": {
+      "elo": 1479.55,
+      "matches_played": 11,
+      "wins": 4,
+      "losses": 7,
+      "win_pct": 36.4
+    },
+    "Soniia CHEAH": {
+      "elo": 1434.56,
+      "matches_played": 44,
+      "wins": 15,
+      "losses": 29,
+      "win_pct": 34.1
+    },
+    "VAIDEHI CHOUDHARI": {
+      "elo": 1402.64,
+      "matches_played": 9,
+      "wins": 0,
+      "losses": 9,
+      "win_pct": 0.0
+    },
+    "Thamolwan POOPRADUBSIL": {
+      "elo": 1459.51,
+      "matches_played": 9,
+      "wins": 3,
+      "losses": 6,
+      "win_pct": 33.3
+    },
+    "YIP Pui Yin": {
+      "elo": 1379.37,
+      "matches_played": 36,
+      "wins": 9,
+      "losses": 27,
+      "win_pct": 25.0
+    },
+    "Rusydina Antardayu RIODINGIN": {
+      "elo": 1439.4,
+      "matches_played": 5,
+      "wins": 0,
+      "losses": 5,
+      "win_pct": 0.0
+    },
+    "Lyanny Alessandra MAINAKY": {
+      "elo": 1345.86,
+      "matches_played": 38,
+      "wins": 9,
+      "losses": 29,
+      "win_pct": 23.7
+    },
+    "Natsumi SHIMODA": {
+      "elo": 1525.15,
+      "matches_played": 6,
+      "wins": 4,
+      "losses": 2,
+      "win_pct": 66.7
+    },
+    "Hsuan-Yu Wendy CHEN": {
+      "elo": 1444.06,
+      "matches_played": 13,
+      "wins": 3,
+      "losses": 10,
+      "win_pct": 23.1
+    },
+    "LALINRAT CHAIWAN": {
+      "elo": 1555.46,
+      "matches_played": 90,
+      "wins": 42,
+      "losses": 48,
+      "win_pct": 46.7
+    },
+    "Natsuki NIDAIRA": {
+      "elo": 1643.89,
+      "matches_played": 115,
+      "wins": 58,
+      "losses": 57,
+      "win_pct": 50.4
+    },
+    "Dinar Dyah AYUSTINE": {
+      "elo": 1482.25,
+      "matches_played": 13,
+      "wins": 5,
+      "losses": 8,
+      "win_pct": 38.5
+    },
+    "Jesica MULJATI": {
+      "elo": 1465.46,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "HO Yen Mei": {
+      "elo": 1500.0,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Delphine LANSAC": {
+      "elo": 1461.97,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Pornpawee CHOCHUWONG": {
+      "elo": 1867.68,
+      "matches_played": 299,
+      "wins": 179,
+      "losses": 120,
+      "win_pct": 59.9
+    },
+    "KISONA Selvaduray": {
+      "elo": 1424.59,
+      "matches_played": 47,
+      "wins": 18,
+      "losses": 29,
+      "win_pct": 38.3
+    },
+    "Ruselli HARTAWAN": {
+      "elo": 1431.44,
+      "matches_played": 54,
+      "wins": 20,
+      "losses": 34,
+      "win_pct": 37.0
+    },
+    "GOH Jin Wei": {
+      "elo": 1539.1,
+      "matches_played": 124,
+      "wins": 54,
+      "losses": 70,
+      "win_pct": 43.5
+    },
+    "Vaishnavi Reddy JAKKA": {
+      "elo": 1367.98,
+      "matches_played": 15,
+      "wins": 1,
+      "losses": 14,
+      "win_pct": 6.7
+    },
+    "LEE Ying Ying": {
+      "elo": 1477.18,
+      "matches_played": 11,
+      "wins": 5,
+      "losses": 6,
+      "win_pct": 45.5
+    },
+    "Chananchida JUCHAROEN": {
+      "elo": 1446.16,
+      "matches_played": 12,
+      "wins": 3,
+      "losses": 9,
+      "win_pct": 25.0
+    },
+    "Sri Krishna Priya KUDARAVALLI": {
+      "elo": 1384.47,
+      "matches_played": 14,
+      "wins": 1,
+      "losses": 13,
+      "win_pct": 7.1
+    },
+    "Line H\u00f8jmark KJAERSFELDT": {
+      "elo": 1547.62,
+      "matches_played": 197,
+      "wins": 82,
+      "losses": 115,
+      "win_pct": 41.6
+    },
+    "Mette POULSEN": {
+      "elo": 1454.22,
+      "matches_played": 6,
+      "wins": 1,
+      "losses": 5,
+      "win_pct": 16.7
+    },
+    "CHEN Su Yu": {
+      "elo": 1407.43,
+      "matches_played": 69,
+      "wins": 24,
+      "losses": 45,
+      "win_pct": 34.8
+    },
+    "Sofie Holmboe DAHL": {
+      "elo": 1475.21,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "TAI Tzu Ying": {
+      "elo": 1989.15,
+      "matches_played": 240,
+      "wins": 190,
+      "losses": 50,
+      "win_pct": 79.2
+    },
+    "Michelle LI": {
+      "elo": 1738.21,
+      "matches_played": 231,
+      "wins": 123,
+      "losses": 108,
+      "win_pct": 53.2
+    },
+    "PAI Yu Po": {
+      "elo": 1354.3,
+      "matches_played": 138,
+      "wins": 39,
+      "losses": 99,
+      "win_pct": 28.3
+    },
+    "SUNG Jihyun": {
+      "elo": 1646.23,
+      "matches_played": 83,
+      "wins": 50,
+      "losses": 33,
+      "win_pct": 60.2
+    },
+    "Busanan ONGBAMRUNGPHAN": {
+      "elo": 1620.86,
+      "matches_played": 279,
+      "wins": 145,
+      "losses": 134,
+      "win_pct": 52.0
+    },
+    "Sayaka SATO": {
+      "elo": 1454.78,
+      "matches_played": 20,
+      "wins": 7,
+      "losses": 13,
+      "win_pct": 35.0
+    },
+    "CHEUNG Ngan Yi": {
+      "elo": 1413.52,
+      "matches_played": 48,
+      "wins": 17,
+      "losses": 31,
+      "win_pct": 35.4
+    },
+    "Nozomi OKUHARA": {
+      "elo": 1721.79,
+      "matches_played": 237,
+      "wins": 157,
+      "losses": 80,
+      "win_pct": 66.2
+    },
+    "Carolina MARIN": {
+      "elo": 2056.2,
+      "matches_played": 199,
+      "wins": 156,
+      "losses": 43,
+      "win_pct": 78.4
+    },
+    "CHIANG Ying Li": {
+      "elo": 1438.34,
+      "matches_played": 37,
+      "wins": 12,
+      "losses": 25,
+      "win_pct": 32.4
+    },
+    "HE Bing Jiao": {
+      "elo": 1920.73,
+      "matches_played": 206,
+      "wins": 145,
+      "losses": 61,
+      "win_pct": 70.4
+    },
+    "Aya OHORI": {
+      "elo": 1750.29,
+      "matches_played": 163,
+      "wins": 77,
+      "losses": 86,
+      "win_pct": 47.2
+    },
+    "Beiwen ZHANG": {
+      "elo": 1590.73,
+      "matches_played": 232,
+      "wins": 130,
+      "losses": 102,
+      "win_pct": 56.0
+    },
+    "Ratchanok INTANON": {
+      "elo": 1786.67,
+      "matches_played": 325,
+      "wins": 215,
+      "losses": 110,
+      "win_pct": 66.2
+    },
+    "LEE Chia Hsin": {
+      "elo": 1370.34,
+      "matches_played": 16,
+      "wins": 2,
+      "losses": 14,
+      "win_pct": 12.5
+    },
+    "Mia BLICHFELDT": {
+      "elo": 1740.71,
+      "matches_played": 157,
+      "wins": 83,
+      "losses": 74,
+      "win_pct": 52.9
+    },
+    "Beatriz CORRALES": {
+      "elo": 1388.02,
+      "matches_played": 38,
+      "wins": 12,
+      "losses": 26,
+      "win_pct": 31.6
+    },
+    "LEE Jang Mi": {
+      "elo": 1471.95,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Natalia Koch ROHDE": {
+      "elo": 1486.9,
+      "matches_played": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_pct": 40.0
+    },
+    "CHEN Xiao Xin": {
+      "elo": 1483.04,
+      "matches_played": 43,
+      "wins": 17,
+      "losses": 26,
+      "win_pct": 39.5
+    },
+    "Kirsty GILMOUR": {
+      "elo": 1449.64,
+      "matches_played": 132,
+      "wins": 44,
+      "losses": 88,
+      "win_pct": 33.3
+    },
+    "Fitriani FITRIANI": {
+      "elo": 1426.38,
+      "matches_played": 58,
+      "wins": 20,
+      "losses": 38,
+      "win_pct": 34.5
+    },
+    "Saina NEHWAL": {
+      "elo": 1504.65,
+      "matches_played": 109,
+      "wins": 55,
+      "losses": 54,
+      "win_pct": 50.5
+    },
+    "CHEN Yu Fei": {
+      "elo": 2111.07,
+      "matches_played": 317,
+      "wins": 262,
+      "losses": 55,
+      "win_pct": 82.6
+    },
+    "Hanna RAMADINI": {
+      "elo": 1486.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "PUSARLA V. Sindhu": {
+      "elo": 1802.71,
+      "matches_played": 280,
+      "wins": 178,
+      "losses": 102,
+      "win_pct": 63.6
+    },
+    "Vrushali GUMMADI": {
+      "elo": 1440.2,
+      "matches_played": 5,
+      "wins": 0,
+      "losses": 5,
+      "win_pct": 0.0
+    },
+    "AAKARSHI KASHYAP": {
+      "elo": 1338.97,
+      "matches_played": 99,
+      "wins": 24,
+      "losses": 75,
+      "win_pct": 24.2
+    },
+    "SMIT TOSHNIWAL": {
+      "elo": 1434.06,
+      "matches_played": 7,
+      "wins": 1,
+      "losses": 6,
+      "win_pct": 14.3
+    },
+    "Amalie HERTZ": {
+      "elo": 1499.44,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Shruti MUNDADA": {
+      "elo": 1472.01,
+      "matches_played": 12,
+      "wins": 5,
+      "losses": 7,
+      "win_pct": 41.7
+    },
+    "Riya MOOKERJEE": {
+      "elo": 1471.48,
+      "matches_played": 17,
+      "wins": 7,
+      "losses": 10,
+      "win_pct": 41.2
+    },
+    "IRA SHARMA": {
+      "elo": 1451.9,
+      "matches_played": 15,
+      "wins": 5,
+      "losses": 10,
+      "win_pct": 33.3
+    },
+    "Anura PRABHUDESAI": {
+      "elo": 1365.55,
+      "matches_played": 12,
+      "wins": 0,
+      "losses": 12,
+      "win_pct": 0.0
+    },
+    "Rasika RAJE": {
+      "elo": 1475.98,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "GADDE Ruthvika Shivani": {
+      "elo": 1460.53,
+      "matches_played": 12,
+      "wins": 4,
+      "losses": 8,
+      "win_pct": 33.3
+    },
+    "Reshma KARTHIK": {
+      "elo": 1482.53,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Rituparna DAS": {
+      "elo": 1506.64,
+      "matches_played": 20,
+      "wins": 11,
+      "losses": 9,
+      "win_pct": 55.0
+    },
+    "Ksenia POLIKARPOVA": {
+      "elo": 1332.52,
+      "matches_played": 30,
+      "wins": 4,
+      "losses": 26,
+      "win_pct": 13.3
+    },
+    "Linda ZETCHIRI": {
+      "elo": 1425.78,
+      "matches_played": 19,
+      "wins": 5,
+      "losses": 14,
+      "win_pct": 26.3
+    },
+    "Saili RANE": {
+      "elo": 1484.98,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Sabrina JAQUET": {
+      "elo": 1340.44,
+      "matches_played": 31,
+      "wins": 7,
+      "losses": 24,
+      "win_pct": 22.6
+    },
+    "GAO Fang Jie": {
+      "elo": 1767.99,
+      "matches_played": 134,
+      "wins": 82,
+      "losses": 52,
+      "win_pct": 61.2
+    },
+    "Ainoa DESMONS": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Debora JILLE": {
+      "elo": 1482.04,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Juliette MOINARD": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "CHANG Ya Lan": {
+      "elo": 1483.6,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Jenjira STADELMANN": {
+      "elo": 1438.34,
+      "matches_played": 22,
+      "wins": 7,
+      "losses": 15,
+      "win_pct": 31.8
+    },
+    "Devi Yunita INDAH SARI": {
+      "elo": 1500.02,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Isabel ZHONG": {
+      "elo": 1352.68,
+      "matches_played": 19,
+      "wins": 3,
+      "losses": 16,
+      "win_pct": 15.8
+    },
+    "Monika RADOVSKA": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Luise HEIM": {
+      "elo": 1444.5,
+      "matches_played": 6,
+      "wins": 1,
+      "losses": 5,
+      "win_pct": 16.7
+    },
+    "Julie Dawall JAKOBSEN": {
+      "elo": 1484.24,
+      "matches_played": 95,
+      "wins": 35,
+      "losses": 60,
+      "win_pct": 36.8
+    },
+    "QI Xuefei": {
+      "elo": 1420.26,
+      "matches_played": 39,
+      "wins": 11,
+      "losses": 28,
+      "win_pct": 28.2
+    },
+    "Minatsu MITANI": {
+      "elo": 1635.18,
+      "matches_played": 24,
+      "wins": 19,
+      "losses": 5,
+      "win_pct": 79.2
+    },
+    "Yvonne LI": {
+      "elo": 1453.42,
+      "matches_played": 122,
+      "wins": 42,
+      "losses": 80,
+      "win_pct": 34.4
+    },
+    "Mariya MITSOVA": {
+      "elo": 1482.17,
+      "matches_played": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_pct": 40.0
+    },
+    "Ronja STERN": {
+      "elo": 1454.95,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "Ayumi MINE": {
+      "elo": 1571.69,
+      "matches_played": 31,
+      "wins": 19,
+      "losses": 12,
+      "win_pct": 61.3
+    },
+    "Natalia PERMINOVA": {
+      "elo": 1410.4,
+      "matches_played": 11,
+      "wins": 0,
+      "losses": 11,
+      "win_pct": 0.0
+    },
+    "SUNG Shuo Yun": {
+      "elo": 1451.76,
+      "matches_played": 143,
+      "wins": 50,
+      "losses": 93,
+      "win_pct": 35.0
+    },
+    "Evgeniya KOSETSKAYA": {
+      "elo": 1471.31,
+      "matches_played": 70,
+      "wins": 21,
+      "losses": 49,
+      "win_pct": 30.0
+    },
+    "Chloe CONEY": {
+      "elo": 1407.53,
+      "matches_played": 26,
+      "wins": 8,
+      "losses": 18,
+      "win_pct": 30.8
+    },
+    "Sayaka TAKAHASHI": {
+      "elo": 1706.02,
+      "matches_played": 94,
+      "wins": 59,
+      "losses": 35,
+      "win_pct": 62.8
+    },
+    "Ayla HUSER": {
+      "elo": 1475.93,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Gayle MAHULETTE": {
+      "elo": 1474.03,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Neslihan ARIN": {
+      "elo": 1542.23,
+      "matches_played": 60,
+      "wins": 29,
+      "losses": 31,
+      "win_pct": 48.3
+    },
+    "Fabienne DEPREZ": {
+      "elo": 1440.13,
+      "matches_played": 19,
+      "wins": 6,
+      "losses": 13,
+      "win_pct": 31.6
+    },
+    "KIM Hyo Min": {
+      "elo": 1545.46,
+      "matches_played": 41,
+      "wins": 21,
+      "losses": 20,
+      "win_pct": 51.2
+    },
+    "Brittney TAM": {
+      "elo": 1424.21,
+      "matches_played": 23,
+      "wins": 7,
+      "losses": 16,
+      "win_pct": 30.4
+    },
+    "Saena KAWAKAMI": {
+      "elo": 1589.14,
+      "matches_played": 90,
+      "wins": 45,
+      "losses": 45,
+      "win_pct": 50.0
+    },
+    "Akane YAMAGUCHI": {
+      "elo": 2086.85,
+      "matches_played": 328,
+      "wins": 257,
+      "losses": 71,
+      "win_pct": 78.4
+    },
+    "Shaunna LI": {
+      "elo": 1498.92,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Catelyn ROZARIO": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Yukino NAKAI": {
+      "elo": 1529.73,
+      "matches_played": 7,
+      "wins": 5,
+      "losses": 2,
+      "win_pct": 71.4
+    },
+    "JI Shu Ting": {
+      "elo": 1545.62,
+      "matches_played": 19,
+      "wins": 12,
+      "losses": 7,
+      "win_pct": 63.2
+    },
+    "Crystal PAN": {
+      "elo": 1458.99,
+      "matches_played": 14,
+      "wins": 5,
+      "losses": 9,
+      "win_pct": 35.7
+    },
+    "Ella SMITH": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Haruko SUZUKI": {
+      "elo": 1515.38,
+      "matches_played": 5,
+      "wins": 3,
+      "losses": 2,
+      "win_pct": 60.0
+    },
+    "Disha GUPTA": {
+      "elo": 1333.63,
+      "matches_played": 31,
+      "wins": 6,
+      "losses": 25,
+      "win_pct": 19.4
+    },
+    "Sally FU": {
+      "elo": 1476.41,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "ZHANG Yi Man": {
+      "elo": 1723.16,
+      "matches_played": 136,
+      "wins": 67,
+      "losses": 69,
+      "win_pct": 49.3
+    },
+    "CAI Yan Yan": {
+      "elo": 1529.92,
+      "matches_played": 66,
+      "wins": 32,
+      "losses": 34,
+      "win_pct": 48.5
+    },
+    "HAN Yue": {
+      "elo": 1912.86,
+      "matches_played": 273,
+      "wins": 172,
+      "losses": 101,
+      "win_pct": 63.0
+    },
+    "Georgina BLAND": {
+      "elo": 1474.34,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "KIM Ga Eun": {
+      "elo": 1784.22,
+      "matches_played": 209,
+      "wins": 114,
+      "losses": 95,
+      "win_pct": 54.5
+    },
+    "Jennifer TAM": {
+      "elo": 1476.74,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "JEON Jui": {
+      "elo": 1454.84,
+      "matches_played": 18,
+      "wins": 6,
+      "losses": 12,
+      "win_pct": 33.3
+    },
+    "DENG Joy Xuan": {
+      "elo": 1423.72,
+      "matches_played": 25,
+      "wins": 7,
+      "losses": 18,
+      "win_pct": 28.0
+    },
+    "Zecily FUNG": {
+      "elo": 1488.01,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Kelly XU": {
+      "elo": 1488.33,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Yingzi JIANG": {
+      "elo": 1499.52,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Louisa MA": {
+      "elo": 1482.8,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Shiori SAITO": {
+      "elo": 1487.21,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Jacqueline Wendy MYERS": {
+      "elo": 1471.16,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Natalie CHI": {
+      "elo": 1496.79,
+      "matches_played": 8,
+      "wins": 4,
+      "losses": 4,
+      "win_pct": 50.0
+    },
+    "LI Xue Rui": {
+      "elo": 1571.42,
+      "matches_played": 50,
+      "wins": 32,
+      "losses": 18,
+      "win_pct": 64.0
+    },
+    "Johanna MAGNUSSON": {
+      "elo": 1472.13,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Debora Rumate VEHRENICA": {
+      "elo": 1473.1,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Lauren LAM": {
+      "elo": 1385.74,
+      "matches_played": 78,
+      "wins": 26,
+      "losses": 52,
+      "win_pct": 33.3
+    },
+    "VU Thi Trang (B)": {
+      "elo": 1461.64,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Rachel HONDERICH": {
+      "elo": 1458.92,
+      "matches_played": 7,
+      "wins": 2,
+      "losses": 5,
+      "win_pct": 28.6
+    },
+    "Jamie HSU": {
+      "elo": 1472.44,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Jennie GAI": {
+      "elo": 1396.2,
+      "matches_played": 19,
+      "wins": 4,
+      "losses": 15,
+      "win_pct": 21.1
+    },
+    "LEE Se Yeon": {
+      "elo": 1507.01,
+      "matches_played": 22,
+      "wins": 11,
+      "losses": 11,
+      "win_pct": 50.0
+    },
+    "YEO Jia Min": {
+      "elo": 1660.02,
+      "matches_played": 166,
+      "wins": 78,
+      "losses": 88,
+      "win_pct": 47.0
+    },
+    "Porntip BURANAPRASERTSUK": {
+      "elo": 1496.11,
+      "matches_played": 19,
+      "wins": 9,
+      "losses": 10,
+      "win_pct": 47.4
+    },
+    "Marion LE TURDU": {
+      "elo": 1499.25,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Zuzana PAVELKOVA": {
+      "elo": 1483.9,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Sara PE\u00d1ALVER": {
+      "elo": 1486.38,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Clara AZURMENDI": {
+      "elo": 1357.3,
+      "matches_played": 63,
+      "wins": 18,
+      "losses": 45,
+      "win_pct": 28.6
+    },
+    "Michelle SK\u00d8DSTRUP": {
+      "elo": 1508.4,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "KATE FOO KUNE": {
+      "elo": 1479.05,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Katerina TOMALOVA": {
+      "elo": 1410.35,
+      "matches_played": 7,
+      "wins": 0,
+      "losses": 7,
+      "win_pct": 0.0
+    },
+    "SIM Yu Jin": {
+      "elo": 1815.06,
+      "matches_played": 111,
+      "wins": 62,
+      "losses": 49,
+      "win_pct": 55.9
+    },
+    "LIN Ying Chun": {
+      "elo": 1481.27,
+      "matches_played": 6,
+      "wins": 2,
+      "losses": 4,
+      "win_pct": 33.3
+    },
+    "LIANG Ting Yu": {
+      "elo": 1362.05,
+      "matches_played": 59,
+      "wins": 18,
+      "losses": 41,
+      "win_pct": 30.5
+    },
+    "CHEUNG Ying Mei": {
+      "elo": 1503.47,
+      "matches_played": 6,
+      "wins": 3,
+      "losses": 3,
+      "win_pct": 50.0
+    },
+    "AN Se Young": {
+      "elo": 2366.82,
+      "matches_played": 334,
+      "wins": 288,
+      "losses": 46,
+      "win_pct": 86.2
+    },
+    "NG Weng Chi": {
+      "elo": 1490.21,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Vaishnavi KARRI": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Tanishq MAMILLA PALLI": {
+      "elo": 1501.15,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Kanika KANWAL": {
+      "elo": 1484.74,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Amolika Singh SISODIYA": {
+      "elo": 1512.6,
+      "matches_played": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_pct": 66.7
+    },
+    "Ritika THAKER": {
+      "elo": 1488.45,
+      "matches_played": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_pct": 40.0
+    },
+    "Simran SINGHI": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Shukla SHALINI SURYAKARAN": {
+      "elo": 1487.52,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "PARDESHI Shreyanshi": {
+      "elo": 1504.37,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Hadia HOSNY": {
+      "elo": 1450.05,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Doha HANY": {
+      "elo": 1385.72,
+      "matches_played": 9,
+      "wins": 0,
+      "losses": 9,
+      "win_pct": 0.0
+    },
+    "Shikha GAUTAM": {
+      "elo": 1479.4,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Prashi JOSHI": {
+      "elo": 1468.58,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "Byeol Lim LEE": {
+      "elo": 1504.21,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "HUNG En-Tzu": {
+      "elo": 1529.81,
+      "matches_played": 7,
+      "wins": 4,
+      "losses": 3,
+      "win_pct": 57.1
+    },
+    "HUNG Yi-Ting": {
+      "elo": 1468.46,
+      "matches_played": 51,
+      "wins": 25,
+      "losses": 26,
+      "win_pct": 49.0
+    },
+    "YU Chien Hui": {
+      "elo": 1458.68,
+      "matches_played": 10,
+      "wins": 3,
+      "losses": 7,
+      "win_pct": 30.0
+    },
+    "Ye Ji KIM": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "BAE Ji Won": {
+      "elo": 1505.85,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Soraya DE VISCH EIJBERGEN": {
+      "elo": 1456.58,
+      "matches_played": 9,
+      "wins": 2,
+      "losses": 7,
+      "win_pct": 22.2
+    },
+    "THINAAH Muralitharan": {
+      "elo": 1489.62,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Lianne TAN": {
+      "elo": 1306.29,
+      "matches_played": 69,
+      "wins": 17,
+      "losses": 52,
+      "win_pct": 24.6
+    },
+    "LIM Yin Fun": {
+      "elo": 1498.39,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Aurum Oktavia WINATA": {
+      "elo": 1485.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Choirunnisa CHOIRUNNISA": {
+      "elo": 1489.51,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Lara LUCAS": {
+      "elo": 1487.42,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Jekaterina ROMANOVA": {
+      "elo": 1487.07,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Viktoriia VOROBEVA": {
+      "elo": 1504.42,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Blanca LUCAS": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Liana LENCEVICA": {
+      "elo": 1487.2,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Aliye DEMIRBAG": {
+      "elo": 1520.95,
+      "matches_played": 7,
+      "wins": 4,
+      "losses": 3,
+      "win_pct": 57.1
+    },
+    "Daniella GONDA": {
+      "elo": 1462.06,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "Julie FRANCONVILLE": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Laura SAROSI": {
+      "elo": 1473.56,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Kristin KUUBA": {
+      "elo": 1415.79,
+      "matches_played": 36,
+      "wins": 9,
+      "losses": 27,
+      "win_pct": 25.0
+    },
+    "Irina Amalie ANDERSEN": {
+      "elo": 1428.92,
+      "matches_played": 11,
+      "wins": 3,
+      "losses": 8,
+      "win_pct": 27.3
+    },
+    "Martina REPISKA": {
+      "elo": 1421.06,
+      "matches_played": 7,
+      "wins": 0,
+      "losses": 7,
+      "win_pct": 0.0
+    },
+    "INSYIRAH Khan": {
+      "elo": 1461.6,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Jia Rong SITO": {
+      "elo": 1468.71,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Yue Yann Jaslyn HOOI": {
+      "elo": 1477.13,
+      "matches_played": 7,
+      "wins": 2,
+      "losses": 5,
+      "win_pct": 28.6
+    },
+    "CHIU Pin-Chian": {
+      "elo": 1689.21,
+      "matches_played": 98,
+      "wins": 48,
+      "losses": 50,
+      "win_pct": 49.0
+    },
+    "LIN Hsiang Ti": {
+      "elo": 1621.47,
+      "matches_played": 117,
+      "wins": 55,
+      "losses": 62,
+      "win_pct": 47.0
+    },
+    "WANG Zhi Yi": {
+      "elo": 2109.64,
+      "matches_played": 254,
+      "wins": 190,
+      "losses": 64,
+      "win_pct": 74.8
+    },
+    "Nairoby Abigail JIMENEZ": {
+      "elo": 1471.24,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Mariana UGALDE": {
+      "elo": 1500.0,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Isabelle RUSLI": {
+      "elo": 1410.05,
+      "matches_played": 8,
+      "wins": 0,
+      "losses": 8,
+      "win_pct": 0.0
+    },
+    "Jordan HART": {
+      "elo": 1370.96,
+      "matches_played": 18,
+      "wins": 2,
+      "losses": 16,
+      "win_pct": 11.1
+    },
+    "Daniela MACIAS": {
+      "elo": 1467.8,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Catherine CHOI": {
+      "elo": 1438.5,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "LEUNG Yuet Yee": {
+      "elo": 1485.95,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "YEUNG Sum Yee": {
+      "elo": 1462.2,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "SONG Hyeon Joo": {
+      "elo": 1487.91,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "LIN Sih Yun": {
+      "elo": 1495.1,
+      "matches_played": 17,
+      "wins": 8,
+      "losses": 9,
+      "win_pct": 47.1
+    },
+    "PARK Ga Eun": {
+      "elo": 1562.44,
+      "matches_played": 24,
+      "wins": 13,
+      "losses": 11,
+      "win_pct": 54.2
+    },
+    "BAE Yeon Ju": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "KIM Na Yeong": {
+      "elo": 1508.49,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "KIM Seong Min": {
+      "elo": 1509.75,
+      "matches_played": 9,
+      "wins": 5,
+      "losses": 4,
+      "win_pct": 55.6
+    },
+    "KIM Joo Eun": {
+      "elo": 1533.78,
+      "matches_played": 31,
+      "wins": 16,
+      "losses": 15,
+      "win_pct": 51.6
+    },
+    "LIN Jhih Yun": {
+      "elo": 1487.75,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Tanvi LAD": {
+      "elo": 1509.28,
+      "matches_played": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_pct": 66.7
+    },
+    "Ashmita CHALIHA": {
+      "elo": 1620.31,
+      "matches_played": 62,
+      "wins": 36,
+      "losses": 26,
+      "win_pct": 58.1
+    },
+    "THET HTAR THUZAR": {
+      "elo": 1348.21,
+      "matches_played": 45,
+      "wins": 9,
+      "losses": 36,
+      "win_pct": 20.0
+    },
+    "NGUYEN Thuy Linh": {
+      "elo": 1587.79,
+      "matches_played": 105,
+      "wins": 50,
+      "losses": 55,
+      "win_pct": 47.6
+    },
+    "Iris WANG": {
+      "elo": 1486.52,
+      "matches_played": 57,
+      "wins": 23,
+      "losses": 34,
+      "win_pct": 40.4
+    },
+    "Marta GONZALEZ": {
+      "elo": 1465.46,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Line CHRISTOPHERSEN": {
+      "elo": 1654.54,
+      "matches_played": 148,
+      "wins": 68,
+      "losses": 80,
+      "win_pct": 45.9
+    },
+    "Airi MIKKELA": {
+      "elo": 1497.74,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Tereza \u0160V\u00c1B\u00cdKOV\u00c1": {
+      "elo": 1359.57,
+      "matches_played": 48,
+      "wins": 14,
+      "losses": 34,
+      "win_pct": 29.2
+    },
+    "Katsiaryna ZABLOTSKAYA": {
+      "elo": 1447.37,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Maria ULITINA": {
+      "elo": 1478.23,
+      "matches_played": 13,
+      "wins": 5,
+      "losses": 8,
+      "win_pct": 38.5
+    },
+    "Paula MOLINS": {
+      "elo": 1479.51,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "L\u00e9Onice HUET": {
+      "elo": 1390.81,
+      "matches_played": 29,
+      "wins": 7,
+      "losses": 22,
+      "win_pct": 24.1
+    },
+    "Ann-Kathrin SPOERI": {
+      "elo": 1488.63,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Amalie SCHULZ": {
+      "elo": 1494.4,
+      "matches_played": 53,
+      "wins": 24,
+      "losses": 29,
+      "win_pct": 45.3
+    },
+    "Anna MIKHALKOVA": {
+      "elo": 1480.99,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Miranda WILSON": {
+      "elo": 1425.36,
+      "matches_played": 6,
+      "wins": 0,
+      "losses": 6,
+      "win_pct": 0.0
+    },
+    "Marie BATOMENE": {
+      "elo": 1408.45,
+      "matches_played": 10,
+      "wins": 1,
+      "losses": 9,
+      "win_pct": 10.0
+    },
+    "Emilie HAMANG": {
+      "elo": 1484.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Yaelle HOYAUX": {
+      "elo": 1401.2,
+      "matches_played": 19,
+      "wins": 5,
+      "losses": 14,
+      "win_pct": 26.3
+    },
+    "Natchananpon ROONGPIBOONSOPIT": {
+      "elo": 1460.03,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Sirada ROONGPIBOONSOPIT": {
+      "elo": 1449.48,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Fabiana SILVA": {
+      "elo": 1491.73,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Laura ALVAREZ": {
+      "elo": 1486.43,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Sara BOYLE": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Putri Kusuma WARDANI": {
+      "elo": 1834.43,
+      "matches_played": 165,
+      "wins": 100,
+      "losses": 65,
+      "win_pct": 60.6
+    },
+    "Rachael DARRAGH": {
+      "elo": 1388.75,
+      "matches_played": 16,
+      "wins": 2,
+      "losses": 14,
+      "win_pct": 12.5
+    },
+    "Nerea IVORRA": {
+      "elo": 1499.86,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Cristina TERUEL": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Kate FROST": {
+      "elo": 1475.73,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Freya REDFEARN": {
+      "elo": 1487.5,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Asuka TAKAHASHI": {
+      "elo": 1578.35,
+      "matches_played": 53,
+      "wins": 30,
+      "losses": 23,
+      "win_pct": 56.6
+    },
+    "Polina BUHROVA": {
+      "elo": 1380.89,
+      "matches_played": 71,
+      "wins": 21,
+      "losses": 50,
+      "win_pct": 29.6
+    },
+    "Anupama UPADHYAYA": {
+      "elo": 1406.59,
+      "matches_played": 47,
+      "wins": 16,
+      "losses": 31,
+      "win_pct": 34.0
+    },
+    "Mariia STOLIARENKO": {
+      "elo": 1457.52,
+      "matches_played": 3,
+      "wins": 0,
+      "losses": 3,
+      "win_pct": 0.0
+    },
+    "Malvika BANSOD": {
+      "elo": 1501.62,
+      "matches_played": 96,
+      "wins": 37,
+      "losses": 59,
+      "win_pct": 38.5
+    },
+    "Imad Farooqui SAMIYA": {
+      "elo": 1442.43,
+      "matches_played": 13,
+      "wins": 4,
+      "losses": 9,
+      "win_pct": 30.8
+    },
+    "KEYURA MOPATI": {
+      "elo": 1452.53,
+      "matches_played": 10,
+      "wins": 3,
+      "losses": 7,
+      "win_pct": 30.0
+    },
+    "TANYA HEMANTH": {
+      "elo": 1349.16,
+      "matches_played": 44,
+      "wins": 9,
+      "losses": 35,
+      "win_pct": 20.5
+    },
+    "Isharani BARUAH": {
+      "elo": 1485.64,
+      "matches_played": 37,
+      "wins": 17,
+      "losses": 20,
+      "win_pct": 45.9
+    },
+    "Ishika JAISWAL": {
+      "elo": 1430.02,
+      "matches_played": 28,
+      "wins": 10,
+      "losses": 18,
+      "win_pct": 35.7
+    },
+    "Kriti BHARADWAJ": {
+      "elo": 1502.05,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Prerana NEELURI": {
+      "elo": 1500.29,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "PURVA BARVE": {
+      "elo": 1486.82,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Anjana KUMARI": {
+      "elo": 1484.56,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Judith MAIR": {
+      "elo": 1488.68,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Nadia FANKHAUSER": {
+      "elo": 1499.97,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Tanina Violette MAMMERI": {
+      "elo": 1472.41,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Milena SCHNIDER": {
+      "elo": 1479.87,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Maryna ILYINSKAYA": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Zo\u00e9 SINICO": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Kim SCHMIDT": {
+      "elo": 1484.71,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Selin H\u00dcBSCH": {
+      "elo": 1487.65,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Wen Chi HSU": {
+      "elo": 1498.99,
+      "matches_played": 127,
+      "wins": 51,
+      "losses": 76,
+      "win_pct": 40.2
+    },
+    "Made Dinda WINDIASARI": {
+      "elo": 1474.07,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Wen Yu ZHANG": {
+      "elo": 1379.48,
+      "matches_played": 55,
+      "wins": 14,
+      "losses": 41,
+      "win_pct": 25.5
+    },
+    "Esther SHI": {
+      "elo": 1463.08,
+      "matches_played": 11,
+      "wins": 4,
+      "losses": 7,
+      "win_pct": 36.4
+    },
+    "TUNG Ciou-Tong": {
+      "elo": 1432.7,
+      "matches_played": 51,
+      "wins": 16,
+      "losses": 35,
+      "win_pct": 31.4
+    },
+    "Komang Ayu Cahya DEWI": {
+      "elo": 1420.54,
+      "matches_played": 43,
+      "wins": 17,
+      "losses": 26,
+      "win_pct": 39.5
+    },
+    "Talia NG": {
+      "elo": 1434.96,
+      "matches_played": 10,
+      "wins": 2,
+      "losses": 8,
+      "win_pct": 20.0
+    },
+    "EOON Qi Xuan": {
+      "elo": 1493.7,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Yuran ZHANG": {
+      "elo": 1483.43,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Lok Yee CHAN": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Victoria NA": {
+      "elo": 1489.31,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Anwesha GOWDA": {
+      "elo": 1503.16,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Pitchaya Elysia VIRAVONG": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Tiffany HO": {
+      "elo": 1485.91,
+      "matches_played": 12,
+      "wins": 4,
+      "losses": 8,
+      "win_pct": 33.3
+    },
+    "Isabella YAN": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Sydney TJONADI": {
+      "elo": 1483.03,
+      "matches_played": 6,
+      "wins": 2,
+      "losses": 4,
+      "win_pct": 33.3
+    },
+    "Victoria TJONADI": {
+      "elo": 1448.41,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Tasnim MIR": {
+      "elo": 1431.62,
+      "matches_played": 27,
+      "wins": 9,
+      "losses": 18,
+      "win_pct": 33.3
+    },
+    "Agnes KOROSI": {
+      "elo": 1400.88,
+      "matches_played": 11,
+      "wins": 1,
+      "losses": 10,
+      "win_pct": 9.1
+    },
+    "Riko GUNJI": {
+      "elo": 1694.31,
+      "matches_played": 63,
+      "wins": 37,
+      "losses": 26,
+      "win_pct": 58.7
+    },
+    "Ania SETIEN": {
+      "elo": 1477.07,
+      "matches_played": 6,
+      "wins": 2,
+      "losses": 4,
+      "win_pct": 33.3
+    },
+    "Juliana Viana VIEIRA": {
+      "elo": 1428.72,
+      "matches_played": 17,
+      "wins": 4,
+      "losses": 13,
+      "win_pct": 23.5
+    },
+    "Ester Nurumi Tri WARDOYO": {
+      "elo": 1585.76,
+      "matches_played": 36,
+      "wins": 20,
+      "losses": 16,
+      "win_pct": 55.6
+    },
+    "Rosy Oktavia PANCASARI": {
+      "elo": 1469.0,
+      "matches_played": 6,
+      "wins": 2,
+      "losses": 4,
+      "win_pct": 33.3
+    },
+    "Pitchamon OPATNIPUTH": {
+      "elo": 1733.01,
+      "matches_played": 77,
+      "wins": 46,
+      "losses": 31,
+      "win_pct": 59.7
+    },
+    "Sarunrak VITIDSARN": {
+      "elo": 1483.49,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Unnati HOODA": {
+      "elo": 1545.94,
+      "matches_played": 46,
+      "wins": 21,
+      "losses": 25,
+      "win_pct": 45.7
+    },
+    "Srivedya GURAZADA": {
+      "elo": 1498.3,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "ZIH Ling HUANG": {
+      "elo": 1475.77,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "WANG Yu Si": {
+      "elo": 1512.9,
+      "matches_played": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_pct": 66.7
+    },
+    "Janani ANANTHAKUMAR": {
+      "elo": 1499.21,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Pornpicha CHOEIKEEWONG": {
+      "elo": 1557.1,
+      "matches_played": 53,
+      "wins": 22,
+      "losses": 31,
+      "win_pct": 41.5
+    },
+    "HUANG Yu-Hsun": {
+      "elo": 1494.4,
+      "matches_played": 73,
+      "wins": 25,
+      "losses": 48,
+      "win_pct": 34.2
+    },
+    "HUANG Ching Ping": {
+      "elo": 1405.44,
+      "matches_played": 33,
+      "wins": 10,
+      "losses": 23,
+      "win_pct": 30.3
+    },
+    "Jackie DENT": {
+      "elo": 1483.45,
+      "matches_played": 10,
+      "wins": 4,
+      "losses": 6,
+      "win_pct": 40.0
+    },
+    "Eliana ZHANG": {
+      "elo": 1522.19,
+      "matches_played": 7,
+      "wins": 5,
+      "losses": 2,
+      "win_pct": 71.4
+    },
+    "Francesca CORBETT": {
+      "elo": 1484.62,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Vanessa Maricela GARCIA CONTRERAS": {
+      "elo": 1454.22,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Vivien SANDORHAZI": {
+      "elo": 1388.93,
+      "matches_played": 17,
+      "wins": 3,
+      "losses": 14,
+      "win_pct": 17.6
+    },
+    "Rachel CHAN": {
+      "elo": 1430.14,
+      "matches_played": 14,
+      "wins": 3,
+      "losses": 11,
+      "win_pct": 21.4
+    },
+    "Samia LIMA": {
+      "elo": 1487.02,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Katelin NGO": {
+      "elo": 1488.29,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Haramara GAITAN": {
+      "elo": 1472.74,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Sabrina SOLIS": {
+      "elo": 1460.29,
+      "matches_played": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 20.0
+    },
+    "Ines Lucia CASTILLO": {
+      "elo": 1377.1,
+      "matches_played": 14,
+      "wins": 1,
+      "losses": 13,
+      "win_pct": 7.1
+    },
+    "KIM Ga Ram": {
+      "elo": 1505.35,
+      "matches_played": 13,
+      "wins": 6,
+      "losses": 7,
+      "win_pct": 46.2
+    },
+    "Karupathevan LETSHANAA": {
+      "elo": 1567.08,
+      "matches_played": 67,
+      "wins": 29,
+      "losses": 38,
+      "win_pct": 43.3
+    },
+    "Ying TSE": {
+      "elo": 1499.42,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Kai Qi (Bernice) TEOH": {
+      "elo": 1479.79,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Kaloyana NALBANTOVA": {
+      "elo": 1469.49,
+      "matches_played": 30,
+      "wins": 12,
+      "losses": 18,
+      "win_pct": 40.0
+    },
+    "Heli NEIMAN": {
+      "elo": 1477.72,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Ramona \u00dcPRUS": {
+      "elo": 1486.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Nella NYQVIST": {
+      "elo": 1487.88,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Catlyn KRUUS": {
+      "elo": 1498.43,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Hristomira POPOVSKA": {
+      "elo": 1450.93,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Yasmine HAMZA": {
+      "elo": 1489.65,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Keisha Fatimah AZZAHRA": {
+      "elo": 1454.58,
+      "matches_played": 21,
+      "wins": 6,
+      "losses": 15,
+      "win_pct": 28.6
+    },
+    "LO Sin Yan Happy": {
+      "elo": 1448.33,
+      "matches_played": 46,
+      "wins": 15,
+      "losses": 31,
+      "win_pct": 32.6
+    },
+    "Akari KURIHARA": {
+      "elo": 1438.52,
+      "matches_played": 8,
+      "wins": 1,
+      "losses": 7,
+      "win_pct": 12.5
+    },
+    "LEE Yu-Hsuan": {
+      "elo": 1364.87,
+      "matches_played": 16,
+      "wins": 1,
+      "losses": 15,
+      "win_pct": 6.2
+    },
+    "Manami SUIZU": {
+      "elo": 1589.64,
+      "matches_played": 54,
+      "wins": 27,
+      "losses": 27,
+      "win_pct": 50.0
+    },
+    "Tomoka MIYAZAKI": {
+      "elo": 1754.12,
+      "matches_played": 128,
+      "wins": 80,
+      "losses": 48,
+      "win_pct": 62.5
+    },
+    "Aadya VARIYATH": {
+      "elo": 1486.35,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Wiktoria DABCZYNSKA": {
+      "elo": 1442.99,
+      "matches_played": 5,
+      "wins": 0,
+      "losses": 5,
+      "win_pct": 0.0
+    },
+    "Husina KOBUGABE": {
+      "elo": 1471.91,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Gladys MBABAZI": {
+      "elo": 1487.95,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "WONG Ling Ching": {
+      "elo": 1532.88,
+      "matches_played": 42,
+      "wins": 21,
+      "losses": 21,
+      "win_pct": 50.0
+    },
+    "Zuzanna JANKOWSKA": {
+      "elo": 1487.29,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Thamonwan NITHIITTIKRAI": {
+      "elo": 1553.94,
+      "matches_played": 19,
+      "wins": 12,
+      "losses": 7,
+      "win_pct": 63.2
+    },
+    "Joanna RUDNA": {
+      "elo": 1497.2,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Joanne NG": {
+      "elo": 1486.38,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Anna TATRANOVA": {
+      "elo": 1452.56,
+      "matches_played": 8,
+      "wins": 2,
+      "losses": 6,
+      "win_pct": 25.0
+    },
+    "Hina AKECHI": {
+      "elo": 1634.81,
+      "matches_played": 58,
+      "wins": 34,
+      "losses": 24,
+      "win_pct": 58.6
+    },
+    "Petra POLANC": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "CHEN Lu": {
+      "elo": 1573.55,
+      "matches_played": 6,
+      "wins": 6,
+      "losses": 0,
+      "win_pct": 100.0
+    },
+    "WU Luo Yu": {
+      "elo": 1559.36,
+      "matches_played": 22,
+      "wins": 13,
+      "losses": 9,
+      "win_pct": 59.1
+    },
+    "Fadilah Shamika MOHAMED RAFI": {
+      "elo": 1449.31,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Yevheniia KANTEMYR": {
+      "elo": 1451.51,
+      "matches_played": 21,
+      "wins": 7,
+      "losses": 14,
+      "win_pct": 33.3
+    },
+    "Yataweemin KETKLIENG": {
+      "elo": 1539.07,
+      "matches_played": 6,
+      "wins": 4,
+      "losses": 2,
+      "win_pct": 66.7
+    },
+    "Nikki RAPRIA": {
+      "elo": 1486.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Saloni Samirbhai MEHTA": {
+      "elo": 1463.22,
+      "matches_played": 13,
+      "wins": 5,
+      "losses": 8,
+      "win_pct": 38.5
+    },
+    "Kaoru SUGIYAMA": {
+      "elo": 1412.0,
+      "matches_played": 26,
+      "wins": 8,
+      "losses": 18,
+      "win_pct": 30.8
+    },
+    "Saranporn SOMBUTWATTHANANUKOOL": {
+      "elo": 1486.29,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "LIANG Ka Wing": {
+      "elo": 1474.98,
+      "matches_played": 9,
+      "wins": 4,
+      "losses": 5,
+      "win_pct": 44.4
+    },
+    "Nicole KRAWCZYK": {
+      "elo": 1486.93,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Rasila MAHARJAN": {
+      "elo": 1487.52,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Nangsal TAMANG": {
+      "elo": 1487.36,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Romane CLOTEAUX-FOUCAULT": {
+      "elo": 1432.65,
+      "matches_played": 6,
+      "wins": 0,
+      "losses": 6,
+      "win_pct": 0.0
+    },
+    "Eyota KWAN": {
+      "elo": 1484.81,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Lyric SU": {
+      "elo": 1484.83,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Chloe HOANG": {
+      "elo": 1507.05,
+      "matches_played": 7,
+      "wins": 4,
+      "losses": 3,
+      "win_pct": 57.1
+    },
+    "Yi En HSIEH": {
+      "elo": 1375.33,
+      "matches_played": 18,
+      "wins": 4,
+      "losses": 14,
+      "win_pct": 22.2
+    },
+    "PENG Yu Wei": {
+      "elo": 1517.18,
+      "matches_played": 14,
+      "wins": 9,
+      "losses": 5,
+      "win_pct": 64.3
+    },
+    "YANG Yu-Chi": {
+      "elo": 1531.7,
+      "matches_played": 4,
+      "wins": 3,
+      "losses": 1,
+      "win_pct": 75.0
+    },
+    "TSAI Hsin-Pei": {
+      "elo": 1475.51,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "WANG Pei Yu": {
+      "elo": 1477.29,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Ruo Hsuan KO": {
+      "elo": 1488.23,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Rakshitha Sree SANTHOSH RAMRAJ": {
+      "elo": 1465.46,
+      "matches_played": 39,
+      "wins": 15,
+      "losses": 24,
+      "win_pct": 38.5
+    },
+    "DAI Wang": {
+      "elo": 1533.62,
+      "matches_played": 12,
+      "wins": 7,
+      "losses": 5,
+      "win_pct": 58.3
+    },
+    "Devika SIHAG": {
+      "elo": 1632.24,
+      "matches_played": 27,
+      "wins": 19,
+      "losses": 8,
+      "win_pct": 70.4
+    },
+    "PUI Chi Wa": {
+      "elo": 1469.17,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Clara LASSAUX": {
+      "elo": 1485.33,
+      "matches_played": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_pct": 40.0
+    },
+    "Anna Siess RYBERG": {
+      "elo": 1487.88,
+      "matches_played": 8,
+      "wins": 3,
+      "losses": 5,
+      "win_pct": 37.5
+    },
+    "JEONG Da Yeon": {
+      "elo": 1488.25,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Nutnalin RATTANAPANUWONG": {
+      "elo": 1481.58,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "LEE So Yul": {
+      "elo": 1518.37,
+      "matches_played": 16,
+      "wins": 9,
+      "losses": 7,
+      "win_pct": 56.2
+    },
+    "LEE Seo Yeon": {
+      "elo": 1488.09,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "YOO A Yeon": {
+      "elo": 1501.54,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "KIM Min Sun": {
+      "elo": 1555.61,
+      "matches_played": 11,
+      "wins": 8,
+      "losses": 3,
+      "win_pct": 72.7
+    },
+    "YOO Seo Yeon": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "HAN Qian Xi": {
+      "elo": 1598.45,
+      "matches_played": 49,
+      "wins": 27,
+      "losses": 22,
+      "win_pct": 55.1
+    },
+    "PARK Min Kyung": {
+      "elo": 1487.24,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Prashansa BONAM": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "MANSI SINGH": {
+      "elo": 1480.34,
+      "matches_played": 8,
+      "wins": 3,
+      "losses": 5,
+      "win_pct": 37.5
+    },
+    "Tanvi SHARMA": {
+      "elo": 1558.44,
+      "matches_played": 21,
+      "wins": 11,
+      "losses": 10,
+      "win_pct": 52.4
+    },
+    "Aashi RAWAT": {
+      "elo": 1476.41,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Navya KANDERI": {
+      "elo": 1498.64,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Sakshi GAHLAWAT": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Deepshikha SINGH": {
+      "elo": 1474.38,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Anmol KHARB": {
+      "elo": 1514.15,
+      "matches_played": 40,
+      "wins": 17,
+      "losses": 23,
+      "win_pct": 42.5
+    },
+    "Shriyanshi VALISHETTY": {
+      "elo": 1434.46,
+      "matches_played": 25,
+      "wins": 10,
+      "losses": 15,
+      "win_pct": 40.0
+    },
+    "Chiara Marvella HANDOYO": {
+      "elo": 1501.33,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Ruzana RUZANA": {
+      "elo": 1482.87,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Bilqis PRASISTA": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Tidapron KLEEBYEESUN": {
+      "elo": 1574.08,
+      "matches_played": 21,
+      "wins": 13,
+      "losses": 8,
+      "win_pct": 61.9
+    },
+    "Tara SHAH": {
+      "elo": 1500.62,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "LOH Zhi Wei": {
+      "elo": 1487.58,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Sorano YOSHIKAWA": {
+      "elo": 1497.55,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Shreya LELE": {
+      "elo": 1430.99,
+      "matches_played": 7,
+      "wins": 0,
+      "losses": 7,
+      "win_pct": 0.0
+    },
+    "Lucie AMIGUET": {
+      "elo": 1497.33,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "CHAN Hao Wai": {
+      "elo": 1490.5,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Karen Yun Qiao FENG": {
+      "elo": 1482.49,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Sai Abhijna BRAHMAKAL": {
+      "elo": 1481.59,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Ulyana VOLSKAYA": {
+      "elo": 1486.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Kavipriya SELVAM": {
+      "elo": 1492.81,
+      "matches_played": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 33.3
+    },
+    "Petra SAARNIVAARA": {
+      "elo": 1481.04,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Stefani STOEVA": {
+      "elo": 1478.23,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Yuan Chi LIAO": {
+      "elo": 1477.93,
+      "matches_played": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 25.0
+    },
+    "Ririna HIRAMOTO": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "HAN Yu Chen": {
+      "elo": 1502.06,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Siti ZULAIKHA": {
+      "elo": 1455.34,
+      "matches_played": 4,
+      "wins": 0,
+      "losses": 4,
+      "win_pct": 0.0
+    },
+    "Ni Kadek Dhinda Amartya PRATIWI": {
+      "elo": 1497.19,
+      "matches_played": 16,
+      "wins": 8,
+      "losses": 8,
+      "win_pct": 50.0
+    },
+    "KIM Min Ji": {
+      "elo": 1503.17,
+      "matches_played": 8,
+      "wins": 4,
+      "losses": 4,
+      "win_pct": 50.0
+    },
+    "Tonrug SAEHENG": {
+      "elo": 1483.84,
+      "matches_played": 8,
+      "wins": 3,
+      "losses": 5,
+      "win_pct": 37.5
+    },
+    "LEE Xin Yi Megan": {
+      "elo": 1489.7,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Alphonsa BIJOMON": {
+      "elo": 1471.31,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Amy WANG": {
+      "elo": 1495.8,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Ria BAIRY": {
+      "elo": 1473.13,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Jenny ZHU": {
+      "elo": 1473.13,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Smrithi ADEPU": {
+      "elo": 1489.16,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Faye HUO": {
+      "elo": 1483.39,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Adita RAO": {
+      "elo": 1504.19,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Prakriti BHARATH": {
+      "elo": 1499.58,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Meghana Reddy MAREDDY": {
+      "elo": 1488.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "AALISHA NAIK": {
+      "elo": 1498.35,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Aditi BHATT": {
+      "elo": 1488.62,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Sakura MASUKI": {
+      "elo": 1495.74,
+      "matches_played": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 50.0
+    },
+    "Thalita Ramadhani WIRYAWAN": {
+      "elo": 1520.15,
+      "matches_played": 17,
+      "wins": 10,
+      "losses": 7,
+      "win_pct": 58.8
+    },
+    "Mutiara Ayu PUSPITASARI": {
+      "elo": 1447.7,
+      "matches_played": 5,
+      "wins": 0,
+      "losses": 5,
+      "win_pct": 0.0
+    },
+    "Dounia PELUPESSY": {
+      "elo": 1492.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Rachel SUGDEN": {
+      "elo": 1485.02,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Juliane PIRON": {
+      "elo": 1485.84,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Palitapat HIRAN-AKKHARAWONG": {
+      "elo": 1485.02,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Kungkaew KAKANIK": {
+      "elo": 1498.11,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    },
+    "Nattanant KULAMAT": {
+      "elo": 1484.21,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Chananchida PHIRIYAPOKANONT": {
+      "elo": 1482.9,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "Anushka SHAHAPURKAR": {
+      "elo": 1486.0,
+      "matches_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0
+    },
+    "XU Wen Jing": {
+      "elo": 1475.52,
+      "matches_played": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0
+    },
+    "Passa-Orn PHANNACHET": {
+      "elo": 1518.16,
+      "matches_played": 6,
+      "wins": 4,
+      "losses": 2,
+      "win_pct": 66.7
+    },
+    "Ella LIN": {
+      "elo": 1498.9,
+      "matches_played": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 50.0
+    }
+  }
+}
